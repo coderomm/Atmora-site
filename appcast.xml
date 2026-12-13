@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Atmora</title>
+    <link>https://atmora.omsharma.tech/appcast.xml</link>
+    <description>Atmora updates</description>
+    <language>en</language>
+    <!-- releases -->
+  </channel>
+</rss>
