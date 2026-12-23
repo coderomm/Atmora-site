@@ -1,23 +1,26 @@
 :root {
-  --ink: #0f1830;
-  --muted: #55607a;
-  --line: #e3e8f2;
-  --bg: #f6f8fc;
-  --accent: #2f5bd3;
+  --ink: #2B2A3A;
+  --muted: #66647A;
+  --line: #E7DFCF;
+  --bg: #F7F3EA;
+  --card: #FFFDF8;
+  --primary: #3F5BA9;
+  --accent: #F2884B;
 }
+@font-face { font-family: Nunito; src: url(assets/fonts/Nunito.ttf) format("truetype"); font-weight: 200 1000; font-display: swap; }
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  font: 17px/1.6 Nunito, ui-rounded, -apple-system, "Helvetica Neue", Arial, sans-serif;
   color: var(--ink);
   background: var(--bg);
 }
-a { color: var(--accent); }
+a { color: var(--primary); }
 .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
 
 header.nav {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(255,255,255,.85); backdrop-filter: blur(10px);
+  background: rgba(247,243,234,.88); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
 header.nav .wrap { display: flex; align-items: center; gap: 24px; height: 60px; }
@@ -28,30 +31,43 @@ header.nav nav a { color: var(--muted); text-decoration: none; font-size: 15px; 
 header.nav nav a:hover { color: var(--ink); }
 
 .hero {
-  color: #fff; text-align: center;
-  background: linear-gradient(rgba(12,20,48,.55), rgba(12,20,48,.75)), url(assets/hero.jpg) center/cover;
-  padding: 110px 0 120px;
+  position: relative; overflow: hidden; color: #fff; text-align: center;
+  background: linear-gradient(#2E4488, #3F5BA9 55%, #8794CC);
+  padding: 92px 0 0;
 }
-.hero img.icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 12px 40px rgba(0,0,0,.35); }
-.hero h1 { font-size: 52px; margin: 22px 0 8px; letter-spacing: -.5px; }
-.hero p { font-size: 20px; max-width: 640px; margin: 0 auto 30px; opacity: .92; }
+.hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+.hero h1, .hero .wrap > p { position: relative; z-index: 3; }
+.hero h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1.08; font-weight: 900; margin: 0 0 14px; letter-spacing: -.5px; }
+.hero p { font-size: 20px; max-width: 600px; margin: 0 auto 30px; opacity: .95; }
+.window {
+  position: relative; max-width: 560px; height: 210px; margin: 120px auto 0; color: var(--ink);
+  background: var(--bg); border-radius: 26px 26px 0 0; box-shadow: 0 -8px 50px rgba(27,42,92,.4);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+}
+.window .bar { position: absolute; left: 24px; top: 20px; display: flex; gap: 9px; }
+.window .bar i { width: 14px; height: 14px; border-radius: 50%; background: var(--accent); }
+.window .bar i:nth-child(2) { background: #E9C46A; }
+.window .bar i:nth-child(3) { background: #8FA6E0; }
+.window button { font: inherit; font-weight: 800; color: var(--ink); background: var(--accent); border: 0; border-radius: 999px; padding: 13px 26px; cursor: pointer; }
+.window button:focus-visible, .btn:focus-visible { outline: 3px solid #1B2A5C; outline-offset: 3px; }
+.window span { color: var(--muted); font-size: 15px; }
 .btn {
   display: inline-block; padding: 13px 26px; border-radius: 999px;
-  background: #fff; color: var(--ink); text-decoration: none; font-weight: 600;
+  background: #fff; color: var(--ink); text-decoration: none; font-weight: 800; position: relative; z-index: 3;
 }
-.btn.dark { background: var(--ink); color: #fff; }
+.btn.dark { background: var(--primary); color: #fff; }
 .btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.6); margin-left: 10px; }
 
 section { padding: 72px 0; }
-section h2 { font-size: 34px; text-align: center; margin: 0 0 10px; }
+section h2 { font-size: 36px; font-weight: 900; letter-spacing: -.3px; text-align: center; margin: 0 0 10px; }
 section .lead { text-align: center; color: var(--muted); margin: 0 auto 40px; max-width: 620px; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-.card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
 .card h3 { margin: 0 0 6px; font-size: 18px; }
 .card p { margin: 0; color: var(--muted); font-size: 15px; }
 
-.pricing { max-width: 560px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 26px; padding: 34px; }
+.pricing { max-width: 560px; margin: 0 auto; background: var(--card); border: 1px solid var(--line); border-radius: 26px; padding: 34px; }
 .pricing h3 { margin: 0; font-size: 26px; }
 .pricing .sub { color: var(--muted); margin: 4px 0 20px; }
 .seats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; background: var(--bg); border-radius: 14px; padding: 5px; }
@@ -65,14 +81,14 @@ section .lead { text-align: center; color: var(--muted); margin: 0 auto 40px; ma
 .pricing .buy { display: block; text-align: center; }
 .pricing .note { text-align: center; color: var(--muted); font-size: 13px; margin-top: 14px; }
 
-.faq details { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin: 10px auto; max-width: 720px; }
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin: 10px auto; max-width: 720px; }
 .faq summary { font-weight: 600; cursor: pointer; }
 .faq p { color: var(--muted); margin: 10px 0 0; }
 
-.doc { max-width: 760px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 36px 40px; }
+.doc { max-width: 760px; margin: 0 auto; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 36px 40px; }
 .doc h1 { margin-top: 0; }
-.doc h2 { font-size: 20px; margin-top: 28px; }
-.doc p, .doc li { color: #2b3550; }
+.doc h2 { text-align: left; font-size: 20px; margin-top: 28px; }
+.doc p, .doc li { color: var(--ink); }
 
 footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted); font-size: 14px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
