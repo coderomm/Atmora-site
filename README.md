@@ -1,6 +1,6 @@
-# Atmora website
+# Tumblesky website
 
-Static site for Atmora: home (features, pricing, download, FAQ, contact), terms with the refund
+Static site for Tumblesky: home (features, pricing, download, FAQ, contact), terms with the refund
 policy, and privacy. Plain HTML and CSS, no build step.
 
 ## Deploy on Vercel
