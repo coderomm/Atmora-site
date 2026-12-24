@@ -15,7 +15,9 @@
 .pill, .win, .card, .qa, .doc, .drop { --ink: #2B2A3A; --muted: #5F5D74; --line: rgba(43,42,58,.1); color: var(--ink); }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 90px; }
+/* The page is something to play with, so taps don't flash blue and drags don't highlight words. Email addresses can still be copied. */
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 90px; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
+main a[href^="mailto:"] { -webkit-user-select: text; user-select: text; }
 html.lenis, html.lenis body { height: auto; }
 body { margin: 0; font: 500 18px/1.55 var(--font), ui-rounded, -apple-system, sans-serif; color: var(--ink); background: var(--page); transition: background 1.2s; -webkit-font-smoothing: antialiased; overflow-x: clip; }
 h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
