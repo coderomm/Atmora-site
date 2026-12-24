@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
-export const metadata: Metadata = { title: "Terms of Service", description: "Plans, payment, refunds and the rules for using Tumblesky." };
+export const metadata: Metadata = { title: "Terms of Service", description: "Plans, payment, refunds and the rules for using Tumblesky, the weather app for Mac.", alternates: { canonical: "/terms" } };
 /* eslint-disable react/no-unescaped-entities */
 export default function Page() {
   return (

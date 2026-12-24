@@ -1,0 +1,32 @@
+import { FAQ } from "@/lib/faq";
+import { PLANS } from "@/lib/plans";
+import { NAME, release, SITE, SUMMARY } from "@/lib/site";
+import { WEATHERS } from "@/lib/weathers";
+/** The site in plain text, for AI assistants that read it. Made from the same words as the pages. */
+export const dynamic = "force-static";
+export function GET() {
+  const latest = release();
+  return new Response(`# ${NAME}
+
+> ${SUMMARY}
+
+- Runs on: macOS 14 Sonoma or later, Apple silicon and Intel
+- Price: one-time purchase, no subscription. ${PLANS.map(p => `${p.name} $${p.price}`).join(", ")} (USD)
+- Status: ${latest ? `version ${latest.version}, download at ${SITE}/download` : "not released yet; the download link will appear on the website at launch"}
+
+## Weather
+
+${WEATHERS.map(w => `- [${w.name}](${SITE}/weather/${w.slug}): ${w.description}`).join("\n")}
+
+## Questions and answers
+
+${FAQ.map(f => `### ${f.q}\n\n${f.a}`).join("\n\n")}
+
+## More
+
+- [Home](${SITE})
+- [Contact](${SITE}/#contact)
+- [Terms and refunds](${SITE}/terms)
+- [Privacy](${SITE}/privacy)
+`, { headers: { "content-type": "text/plain; charset=utf-8" } });
+}

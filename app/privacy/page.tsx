@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
-export const metadata: Metadata = { title: "Privacy Policy", description: "What little information is involved in buying and using Tumblesky." };
+export const metadata: Metadata = { title: "Privacy Policy", description: "What little information is involved in buying and using Tumblesky, the weather app for Mac. No tracking, no analytics, no screen access.", alternates: { canonical: "/privacy" } };
 /* eslint-disable react/no-unescaped-entities */
 export default function Page() {
   return (

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Calm } from "@/components/Calm";
 import { Faq } from "@/components/Faq";
 import { Footer } from "@/components/Footer";
@@ -5,13 +6,18 @@ import { Hero } from "@/components/Hero";
 import { Apple } from "@/components/Icons";
 import { Play } from "@/components/Play";
 import { Pricing } from "@/components/Pricing";
+import { Schema } from "@/components/Schema";
 import { Year } from "@/components/Year";
+import { homeSchema } from "@/lib/schema";
 import { EMAIL, release } from "@/lib/site";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const latest = release();
   return (
     <>
+      <Schema data={homeSchema()} />
       <main>
         <Hero /><Year /><Play /><Calm /><Pricing /><Faq />
         <section className="end" id="download" data-weather="1">

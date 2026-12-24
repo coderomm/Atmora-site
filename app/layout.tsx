@@ -2,14 +2,18 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { Nav } from "@/components/Nav";
 import { Sky } from "@/components/Sky";
+import { NAME, SITE, SUMMARY } from "@/lib/site";
 import "./globals.css";
 
 const nunito = localFont({ src: "./fonts/Nunito.ttf", weight: "200 1000", variable: "--font", display: "swap" });
-const description = "Tumblesky fills your Mac desktop with snow, leaves, petals and rain that land on your windows and invite you to play.";
+const title = "Tumblesky: snow, rain and fireworks for your Mac desktop";
 export const metadata: Metadata = {
-  metadataBase: new URL("https://atmora.omsharma.tech"),
-  title: { default: "Tumblesky: weather you can play with", template: "%s · Tumblesky" },
-  description, openGraph: { title: "Tumblesky", description: "Weather you can play with, on your Mac.", type: "website", url: "/" }, twitter: { card: "summary_large_image" },
+  metadataBase: new URL(SITE), applicationName: NAME, category: "technology",
+  title: { default: title, template: `%s | ${NAME}` }, description: SUMMARY,
+  openGraph: { title, description: SUMMARY, type: "website", siteName: NAME, locale: "en_US", url: "/" }, twitter: { card: "summary_large_image", title, description: SUMMARY },
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
+  // Set these where the site is hosted, once the search consoles hand out their codes.
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION, other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined },
 };
 export const viewport: Viewport = { themeColor: "#2E4488" };
 

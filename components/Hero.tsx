@@ -2,17 +2,20 @@
 import { useEffect, useRef, useState } from "react";
 import { animate, motion, useMotionValue, useReducedMotion, type MotionValue } from "motion/react";
 import { SEASONS } from "@/lib/weather";
-import { SEASON_NAMES, useSky } from "./Sky";
+import { useSky } from "./Sky";
+import { Behind } from "./Behind";
+import { Picker } from "./Picker";
 import { Apple, SeasonIcon } from "./Icons";
 import { Leaf } from "./Leaf";
 
 const TITLE = ["Weather", "you can", "play with."];
-const DOCK = ["#5AA2FF", "#FFA94D", "#5CD494", "#FF6FA0", "tumblesky", "#9A86FF", "#45CFE0", "#FFD65A", "#A8AFBD"];
+const DOCK = ["SuperGitSight", "MilestoneClip", "CodeClip", "Tumblesky", "Collabydraw", "Shopify"];
 
 function Tumble() {
   let n = 0;
   return (
-    <h1 aria-label="Weather you can play with.">
+    <h1>
+      <span className="sr">Weather you can play with.</span>
       {TITLE.map(line => (
         <span className="line" key={line} aria-hidden>
           {[...line].map((ch, i) => {
@@ -38,9 +41,12 @@ function Clock() {
 }
 
 function Desk() {
-  const { season, pick, gust } = useSky(), still = useReducedMotion();
+  const { season } = useSky(), still = useReducedMotion();
   const area = useRef<HTMLDivElement>(null), [front, setFront] = useState("note"), [played, setPlayed] = useState(false);
   const nx = useMotionValue(0), px = useMotionValue(0);
+  // The other wallpapers load once the page is up.
+  const [all, setAll] = useState(false);
+  useEffect(() => { const t = setTimeout(() => setAll(true), 1500); return () => clearTimeout(t); }, []);
   // One small wiggle, so it's plain the windows can be moved.
   useEffect(() => { if (still) return; const t = setTimeout(() => { if (nx.get() === 0) shake(nx); }, 2600); return () => clearTimeout(t); }, [nx, still]);
   const win = (id: string) => ({
@@ -51,19 +57,13 @@ function Desk() {
     <div className="desk-wrap">
       <Leaf className="on-desk" />
       <div className="desk" data-ledge="26" data-r="38" data-catch=".22">
-        {SEASONS.map(s => <img key={s} className="wall" data-on={s === season} src={`/wallpapers/${s}.webp`} alt="" loading={s === "winter" ? "eager" : "lazy"} />)}
+        {SEASONS.map(s => (all || s === season || s === "winter") && <img key={s} className="wall" data-on={s === season} src={`/wallpapers/${s}.webp`} srcSet={`/wallpapers/${s}-800.webp 800w, /wallpapers/${s}.webp 2000w`} sizes="(max-width: 700px) 100vw, 1180px" alt="" />)}
+        <Behind />
         <div className="menubar" aria-hidden><Apple /><b>Tumblesky</b><span className="m">File</span><span className="m">Edit</span><span className="m">View</span><i /><SeasonIcon season={season} /><Clock /></div>
         <div className="area" ref={area}>
           <motion.div className="win picker" {...win("pick")} style={{ ...win("pick").style, x: px }}>
             <div className="bar"><u /><u /><u /><b>Choose the weather</b></div>
-            <div className="tiles">
-              {SEASONS.map(s => (
-                <button key={s} type="button" aria-pressed={season === s} onClick={e => { pick(s); const r = e.currentTarget.getBoundingClientRect(); setTimeout(() => gust(r.left + r.width / 2, r.top, 18), 60); }}>
-                  {season === s && <motion.i layoutId="tile" transition={{ type: "spring", stiffness: 380, damping: 28 }} />}
-                  <span><SeasonIcon season={s} /></span><em>{SEASON_NAMES[s]}</em>
-                </button>
-              ))}
-            </div>
+            <Picker id="tile" />
           </motion.div>
           <motion.div className="win note" {...win("note")} style={{ ...win("note").style, x: nx }}>
             <div className="bar"><u /><u /><u /><b>Today</b></div>
@@ -72,7 +72,7 @@ function Desk() {
           </motion.div>
         </div>
         <div className="dock" data-ledge="12" data-r="22" data-z="1" aria-hidden>
-          {DOCK.map(c => c === "tumblesky" ? <img key={c} src="/brand/icon.svg" alt="" /> : <span key={c} style={{ background: `linear-gradient(${c}, color-mix(in srgb, ${c} 74%, #223))` }} />)}
+          {DOCK.map(n => <span key={n} data-name={n}><img src={n === "Tumblesky" ? "/brand/icon.svg" : `/brand/dock/${n.toLowerCase()}.webp`} alt="" width={52} height={52} /></span>)}
         </div>
       </div>
     </div>
@@ -83,12 +83,12 @@ export function Hero() {
   const rise = (delay: number) => ({ initial: { opacity: 0, y: 24 }, animate: { opacity: 1, y: 0 }, transition: { delay, duration: .7, ease: [.2, .8, .2, 1] as const } });
   return (
     <section className="hero" data-weather="1">
-      <div className="skies" aria-hidden>{SEASONS.map(s => <i key={s} className={`sky-${s}`} />)}</div>
+      <div className="skies" aria-hidden>{SEASONS.map(s => <i key={s} className={`sky-${s}`} />)}<Behind page /></div>
       <Tumble />
-      <motion.p {...rise(.75)}>Tumblesky fills your Mac desktop with snow, leaves, petals and rain that land on your windows and invite you to play.</motion.p>
+      <motion.p {...rise(.75)}>Tumblesky brings nine kinds of weather to your Mac desktop. Snow piles up on your windows, leaves wait to be swept, and fireworks open where you click.</motion.p>
       <motion.div className="cta" {...rise(.9)}><a className="btn light" href="#pricing"><Apple />Get Tumblesky</a><a className="btn ghost" href="#play">See what it does</a></motion.div>
       <motion.div {...rise(1.05)} className="stage"><Desk /></motion.div>
-      <motion.p className="hint" {...rise(1.5)}>Go on, play. Drag a window, change the weather, poke the leaf.</motion.p>
+      <motion.p className="hint" {...rise(1.5)}>Go on, play. Try all nine, drag a window, poke the leaf.</motion.p>
     </section>
   );
 }
