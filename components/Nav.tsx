@@ -25,7 +25,7 @@ export function Nav() {
             <SeasonIcon season={season} /><span>{SEASON_NAMES[season]}</span><svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2.500 4.500 6 8l3.500-3.500" /></svg>
           </button>
           <AnimatePresence>{open && (
-            <motion.div id="weathers" className="drop" data-ledge="0" data-catch="0" data-z="9" data-fixed="1" initial={{ opacity: 0, y: -12, scale: .94 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -8, scale: .96 }} transition={{ type: "spring", stiffness: 420, damping: 30 }}>
+            <motion.div id="weathers" className="drop" data-ledge="0" data-catch="0" data-z="9" data-fixed="1" initial={{ opacity: 0, y: -12, scale: .94 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -8, scale: .96, transition: { duration: .14 } }} transition={{ type: "spring", stiffness: 420, damping: 30 }}>
               <Picker id="drop" onPick={() => setOpen(false)} />
             </motion.div>)}
           </AnimatePresence>
