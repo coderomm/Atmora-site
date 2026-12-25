@@ -1,26 +1,15 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Terms of Service · Tumblesky</title>
-  <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="nav">
-    <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/icon.png" alt="">Tumblesky</a>
-      <nav><a href="index.html#pricing">Pricing</a><a href="privacy.html">Privacy</a><a href="index.html#contact">Contact</a></nav>
-    </div>
-  </header>
-
-  <section>
-    <div class="doc">
+import type { Metadata } from "next";
+import { Footer } from "@/components/Footer";
+export const metadata: Metadata = { title: "Terms of Service", description: "Plans, payment, refunds and the rules for using Tumblesky, the weather app for Mac.", alternates: { canonical: "/terms" } };
+/* eslint-disable react/no-unescaped-entities */
+export default function Page() {
+  return (
+    <>
+      <main className="paper" data-weather=".3"><article className="doc" data-ledge="16" data-r="30">
       <h1>Terms of Service</h1>
       <p><em>Effective 13 December 2026</em></p>
 
-      <p>These terms cover your purchase and use of Tumblesky, a macOS desktop app ("the app"). By buying or using the app you agree to them.</p>
+      <p>These terms cover your purchase and use of Tumblesky, a macOS desktop app (“the app”). By buying or using the app you agree to them.</p>
 
       <h2>1. The product</h2>
       <p>Tumblesky is downloadable software for macOS 14 or later that shows weather effects on your desktop. It is sold as a one-time purchase; there is no subscription.</p>
@@ -32,10 +21,10 @@
         <li><strong>5 Macs</strong> — up to five activated Macs</li>
         <li><strong>Unlimited</strong> — any number of Macs you own or use</li>
       </ul>
-      <p>A license is personal to the buyer. You may move a seat from one Mac to another with "Deactivate this Mac" in the app. You may not resell, share publicly or redistribute license keys.</p>
+      <p>A license is personal to the buyer. You may move a seat from one Mac to another with “Deactivate this Mac” in the app. You may not resell, share publicly or redistribute license keys.</p>
 
       <h2>3. Price and payment</h2>
-      <p>Prices are shown on the <a href="index.html#pricing">pricing section</a> in US dollars. Charges are one-time for the selected plan. Payments are processed by Dodo Payments, which acts as merchant of record and handles payment, invoicing and applicable sales tax or VAT. Dodo Payments' <a href="https://dodopayments.com/buyer-terms">buyer terms</a> also apply to your purchase.</p>
+      <p>Prices are shown on the <a href="/#pricing">pricing section</a> in US dollars. Charges are one-time for the selected plan. Payments are processed by Dodo Payments, which acts as merchant of record and handles payment, invoicing and applicable sales tax or VAT. Dodo Payments’ <a href="https://dodopayments.com/buyer-terms">buyer terms</a> also apply to your purchase.</p>
 
       <h2>4. Delivery</h2>
       <p>Your license key is sent by email to the address used at checkout, normally within a few minutes. The app can be downloaded from this website.</p>
@@ -56,21 +45,15 @@
       <p>Do not reverse engineer, crack or bypass the licensing of the app, or use it in any unlawful way.</p>
 
       <h2>8. Warranty and liability</h2>
-      <p>The app is provided "as is". To the extent the law allows, we are not liable for indirect or consequential losses, and our total liability is limited to the amount you paid for the app.</p>
+      <p>The app is provided “as is”. To the extent the law allows, we are not liable for indirect or consequential losses, and our total liability is limited to the amount you paid for the app.</p>
 
       <h2>9. Changes</h2>
       <p>We may update these terms; the effective date above will change when we do. Purchases are governed by the terms in effect at the time of purchase.</p>
 
       <h2>10. Contact</h2>
       <p>Email <a href="mailto:mail.coderom@gmail.com">mail.coderom@gmail.com</a>.</p>
-    </div>
-  </section>
-
-  <footer>
-    <div class="wrap">
-      <span>© 2026 Tumblesky</span>
-      <nav><a href="terms.html">Terms</a><a href="terms.html#refunds">Refunds</a><a href="privacy.html">Privacy</a><a href="mailto:mail.coderom@gmail.com">Contact</a></nav>
-    </div>
-  </footer>
-</body>
-</html>
+    </article></main>
+      <Footer />
+    </>
+  );
+}

@@ -1,0 +1,23 @@
+import { FAQ } from "./faq";
+import { PLANS } from "./plans";
+import { NAME, release, SITE, SUMMARY, UPDATED } from "./site";
+import { WEATHERS, type WeatherPage } from "./weathers";
+/** What the pages are about, written for search engines. No ratings until there are real ones. */
+const app = `${SITE}/#app`, org = `${SITE}/#maker`;
+export const homeSchema = () => {
+  const latest = release();
+  return { "@context": "https://schema.org", "@graph": [
+    { "@type": "Organization", "@id": org, name: NAME, url: SITE, logo: `${SITE}/brand/icon-512.png` },
+    { "@type": "WebSite", "@id": `${SITE}/#site`, name: NAME, url: SITE, inLanguage: "en", publisher: { "@id": org } },
+    { "@type": "SoftwareApplication", "@id": app, name: NAME, url: SITE, description: SUMMARY, image: `${SITE}/opengraph-image.png`, screenshot: WEATHERS.map(w => `${SITE}/media/og-${w.slug}.jpg`),
+      applicationCategory: "DesktopEnhancementApplication", operatingSystem: "macOS 14 or later", publisher: { "@id": org }, featureList: WEATHERS.map(w => w.name),
+      ...(latest && { softwareVersion: latest.version, downloadUrl: `${SITE}/download` }),
+      offers: PLANS.map(p => ({ "@type": "Offer", name: p.sub, price: p.price, priceCurrency: "USD", url: `${SITE}/#pricing`, ...(latest && { availability: "https://schema.org/InStock" }) })) },
+    { "@type": "FAQPage", "@id": `${SITE}/#faq`, mainEntity: FAQ.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+  ] };
+};
+export const weatherSchema = (w: WeatherPage) => { const url = `${SITE}/weather/${w.slug}`; return { "@context": "https://schema.org", "@graph": [
+  { "@type": "WebPage", "@id": url, url, name: w.title, description: w.description, inLanguage: "en", dateModified: UPDATED, about: { "@id": app }, isPartOf: { "@id": `${SITE}/#site` } },
+  { "@type": "VideoObject", name: `${w.name} in Tumblesky`, description: w.description, thumbnailUrl: `${SITE}/media/og-${w.slug}.jpg`, contentUrl: `${SITE}/media/year-${w.id}.mp4`, uploadDate: `${UPDATED}T00:00:00Z`, duration: "PT8S" },
+  { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: NAME, item: SITE }, { "@type": "ListItem", position: 2, name: w.name, item: url }] },
+] }; };

@@ -1,22 +1,11 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy · Tumblesky</title>
-  <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="nav">
-    <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/icon.png" alt="">Tumblesky</a>
-      <nav><a href="index.html#pricing">Pricing</a><a href="terms.html">Terms</a><a href="index.html#contact">Contact</a></nav>
-    </div>
-  </header>
-
-  <section>
-    <div class="doc">
+import type { Metadata } from "next";
+import { Footer } from "@/components/Footer";
+export const metadata: Metadata = { title: "Privacy Policy", description: "What little information is involved in buying and using Tumblesky, the weather app for Mac. No tracking, no analytics, no screen access.", alternates: { canonical: "/privacy" } };
+/* eslint-disable react/no-unescaped-entities */
+export default function Page() {
+  return (
+    <>
+      <main className="paper" data-weather=".3"><article className="doc" data-ledge="16" data-r="30">
       <h1>Privacy Policy</h1>
       <p><em>Effective 13 December 2026</em></p>
 
@@ -27,7 +16,7 @@
 
       <h2>What leaves your Mac</h2>
       <ul>
-        <li><strong>License checks.</strong> When you activate, and about once a day, the app sends your license key and your Mac's name to Dodo Payments' license service to confirm the license is valid.</li>
+        <li><strong>License checks.</strong> When you activate, and about once a day, the app sends your license key and your Mac’s name to Dodo Payments’ license service to confirm the license is valid.</li>
         <li><strong>Updates.</strong> The app checks for new versions by downloading an update feed. No personal data is sent.</li>
         <li><strong>Snowy cards.</strong> If you choose to email a snow card, it is handed to your own mail app; we never see it.</li>
       </ul>
@@ -44,14 +33,8 @@
 
       <h2>Contact</h2>
       <p>Email <a href="mailto:mail.coderom@gmail.com">mail.coderom@gmail.com</a>.</p>
-    </div>
-  </section>
-
-  <footer>
-    <div class="wrap">
-      <span>© 2026 Tumblesky</span>
-      <nav><a href="terms.html">Terms</a><a href="terms.html#refunds">Refunds</a><a href="privacy.html">Privacy</a><a href="mailto:mail.coderom@gmail.com">Contact</a></nav>
-    </div>
-  </footer>
-</body>
-</html>
+    </article></main>
+      <Footer />
+    </>
+  );
+}
