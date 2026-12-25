@@ -1,5 +1,6 @@
 import { FAQ } from "@/lib/faq";
 import { PLANS } from "@/lib/plans";
+import { GUIDES } from "@/lib/guides";
 import { NAME, release, SITE, SUMMARY } from "@/lib/site";
 import { WEATHERS } from "@/lib/weathers";
 /** The site in plain text, for AI assistants that read it. Made from the same words as the pages. */
@@ -17,6 +18,14 @@ export function GET() {
 ## Weather
 
 ${WEATHERS.map(w => `- [${w.name}](${SITE}/weather/${w.slug}): ${w.description}`).join("\n")}
+
+## Guides
+
+${GUIDES.map(g => `- [${g.title}](${SITE}/guides/${g.slug}): ${g.description}`).join("\n")}
+
+## What it does not do
+
+- No sound, no live local weather, no Shortcuts support, no iPhone or iPad app
 
 ## Questions and answers
 

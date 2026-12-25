@@ -198,3 +198,8 @@ h1 .line > span { display: inline-block; will-change: transform; }
   .year { height: auto; } .year .pin { position: static; height: auto; padding-block: 90px; background: var(--page); color: inherit; } .words, .steps { display: none; }
   .frame { aspect-ratio: auto; height: auto; box-shadow: none; display: grid; gap: 34px; } .frame figure { position: static; } .frame .scene { height: auto; } .frame .scene > * { position: static; height: auto; border-radius: 26px; } .frame figcaption { display: block; padding: 14px 4px; font-size: 19px; }
 }
+
+/* Guides */
+.more-kinds { padding-top: 6px; } .kinds b a { color: #fff; }
+.guide ol { margin: 10px 0; padding-left: 22px; list-style: decimal; } .guide a { color: #34509F; font-weight: 700; } .guide .crumb { margin: 0 0 12px; } .guide .aside { background: #EEF2FC; border-radius: 16px; padding: 14px 18px; font-size: 16px; }
+.table { overflow-x: auto; margin: 16px 0; } .table table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 16px; line-height: 1.4; } .table th, .table td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); } .table thead th { font-size: 14px; color: var(--muted); }
