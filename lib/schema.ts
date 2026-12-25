@@ -1,4 +1,5 @@
 import { FAQ } from "./faq";
+import { MAKER } from "./maker";
 import { PLANS } from "./plans";
 import { NAME, release, SITE, SUMMARY, UPDATED } from "./site";
 import { WEATHERS, type WeatherPage } from "./weathers";
@@ -7,7 +8,7 @@ const app = `${SITE}/#app`, org = `${SITE}/#maker`;
 export const homeSchema = () => {
   const latest = release();
   return { "@context": "https://schema.org", "@graph": [
-    { "@type": "Organization", "@id": org, name: NAME, url: SITE, logo: `${SITE}/brand/icon-512.png` },
+    { "@type": "Organization", "@id": org, name: NAME, url: SITE, logo: `${SITE}/brand/icon-512.png`, founder: { "@type": "Person", name: MAKER.name, url: MAKER.url, sameAs: MAKER.links.map(l => l.href) } },
     { "@type": "WebSite", "@id": `${SITE}/#site`, name: NAME, url: SITE, inLanguage: "en", publisher: { "@id": org } },
     { "@type": "SoftwareApplication", "@id": app, name: NAME, url: SITE, description: SUMMARY, image: `${SITE}/opengraph-image.png`, screenshot: WEATHERS.map(w => `${SITE}/media/og-${w.slug}.jpg`),
       applicationCategory: "DesktopEnhancementApplication", operatingSystem: "macOS 14 or later", publisher: { "@id": org }, featureList: WEATHERS.map(w => w.name),
