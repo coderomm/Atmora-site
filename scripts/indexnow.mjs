@@ -1,7 +1,7 @@
 // Tells Bing and the other IndexNow search engines about every page. Run it after publishing:
 //     npm run indexnow
 import fs from "node:fs";
-const site = "https://atmora.omsharma.tech";
+const site = "https://tumblesky.app";
 // The key is public: it only proves these pages are ours. It's the name of the file in public/.
 const key = fs.readdirSync(new URL("../public", import.meta.url)).find(f => /^[0-9a-f]{32}\.txt$/.test(f)).slice(0, 32);
 const xml = await (await fetch(`${site}/sitemap.xml`)).text();

@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 /** The site's address, in one place. Change it here if the site moves. */
-export const SITE = "https://atmora.omsharma.tech";
+export const SITE = "https://tumblesky.app";
 export const NAME = "Tumblesky";
 export const SUMMARY = "Tumblesky is a Mac app that brings nine kinds of weather to your desktop, and lets you play with it. Snow lands on your windows and shakes off. Pay once.";
 /** When the pages' words last changed, for search engines. */
