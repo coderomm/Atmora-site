@@ -48,8 +48,8 @@ function Desk() {
   // The other wallpapers load once the page is up.
   const [all, setAll] = useState(false);
   useEffect(() => { const t = setTimeout(() => setAll(true), 1500); return () => clearTimeout(t); }, []);
-  // One small wiggle, so it's plain the windows can be moved.
-  useEffect(() => { if (still) return; const t = setTimeout(() => { if (nx.get() === 0) shake(nx); }, 2600); return () => clearTimeout(t); }, [nx, still]);
+  // One small wiggle once the snow has settled, so it's plain the windows can be moved.
+  useEffect(() => { if (still) return; const t = setTimeout(() => { if (nx.get() === 0) shake(nx); }, 3900); return () => clearTimeout(t); }, [nx, still]);
   const win = (id: string) => ({
     drag: true as const, dragConstraints: area, dragElastic: .1, dragMomentum: false, onPointerDown: () => setFront(id), onDragStart: () => setPlayed(true),
     whileDrag: { cursor: "grabbing" }, "data-ledge": "26", "data-loose": "", "data-r": "16", "data-z": front === id ? "3" : "2", style: { zIndex: front === id ? 3 : 2 },
