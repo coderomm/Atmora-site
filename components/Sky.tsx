@@ -3,6 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState } f
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
+import { cancelFrame, frame } from "motion/react";
 import { NIGHTS, Weather, type Season } from "@/lib/weather";
 
 const Ctx = createContext<{ season: Season; pick: (s: Season) => void; gust: (x: number, y: number, n?: number) => void; glide: (y: number) => void }>({ season: "winter", pick: () => {}, gust: () => {}, glide: () => {} });
@@ -25,9 +26,10 @@ export function Sky({ children }: { children: React.ReactNode }) {
     gsap.registerPlugin(ScrollTrigger);
     const lenis = smooth.current = new Lenis({ anchors: { offset: -70 }, lerp: .12 });
     lenis.on("scroll", ScrollTrigger.update);
-    const raf = (t: number) => lenis.raf(t * 1000);
-    gsap.ticker.add(raf); gsap.ticker.lagSmoothing(0);
-    return () => { w.destroy(); gsap.ticker.remove(raf); lenis.destroy(); smooth.current = null; };
+    // Scroll first, then the page moves, then the weather is drawn: all in one frame.
+    const raf = ({ timestamp }: { timestamp: number }) => lenis.raf(timestamp);
+    frame.read(raf, true); gsap.ticker.lagSmoothing(0);
+    return () => { w.destroy(); cancelFrame(raf); lenis.destroy(); smooth.current = null; };
   }, []);
 
   const pick = useCallback((s: Season) => { wanted.current = s; setSeason(s); weather.current?.setSeason(s); }, []);

@@ -1,4 +1,6 @@
 import { FAQ } from "./faq";
+import type { Guide } from "./guides";
+import { MAKER } from "./maker";
 import { PLANS } from "./plans";
 import { NAME, release, SITE, SUMMARY, UPDATED } from "./site";
 import { WEATHERS, type WeatherPage } from "./weathers";
@@ -7,7 +9,7 @@ const app = `${SITE}/#app`, org = `${SITE}/#maker`;
 export const homeSchema = () => {
   const latest = release();
   return { "@context": "https://schema.org", "@graph": [
-    { "@type": "Organization", "@id": org, name: NAME, url: SITE, logo: `${SITE}/brand/icon-512.png` },
+    { "@type": "Organization", "@id": org, name: NAME, url: SITE, logo: `${SITE}/brand/icon-512.png`, founder: { "@type": "Person", name: MAKER.name, url: MAKER.url, sameAs: MAKER.links.map(l => l.href) } },
     { "@type": "WebSite", "@id": `${SITE}/#site`, name: NAME, url: SITE, inLanguage: "en", publisher: { "@id": org } },
     { "@type": "SoftwareApplication", "@id": app, name: NAME, url: SITE, description: SUMMARY, image: `${SITE}/opengraph-image.png`, screenshot: WEATHERS.map(w => `${SITE}/media/og-${w.slug}.jpg`),
       applicationCategory: "DesktopEnhancementApplication", operatingSystem: "macOS 14 or later", publisher: { "@id": org }, featureList: WEATHERS.map(w => w.name),
@@ -20,4 +22,8 @@ export const weatherSchema = (w: WeatherPage) => { const url = `${SITE}/weather/
   { "@type": "WebPage", "@id": url, url, name: w.title, description: w.description, inLanguage: "en", dateModified: UPDATED, about: { "@id": app }, isPartOf: { "@id": `${SITE}/#site` } },
   { "@type": "VideoObject", name: `${w.name} in Tumblesky`, description: w.description, thumbnailUrl: `${SITE}/media/og-${w.slug}.jpg`, contentUrl: `${SITE}/media/year-${w.id}.mp4`, uploadDate: `${UPDATED}T00:00:00Z`, duration: "PT8S" },
   { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: NAME, item: SITE }, { "@type": "ListItem", position: 2, name: w.name, item: url }] },
+] }; };
+export const guideSchema = (g: Guide) => { const url = `${SITE}/guides/${g.slug}`; return { "@context": "https://schema.org", "@graph": [
+  { "@type": "Article", "@id": url, mainEntityOfPage: url, headline: g.title, description: g.description, image: `${SITE}/media/${g.image}`, inLanguage: "en", datePublished: g.date, dateModified: g.date, author: { "@type": "Person", name: MAKER.name, url: MAKER.url }, publisher: { "@id": org, "@type": "Organization", name: NAME, url: SITE } },
+  { "@type": "BreadcrumbList", itemListElement: [[NAME, SITE], ["Guides", `${SITE}/guides`], [g.title, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
 ] }; };
