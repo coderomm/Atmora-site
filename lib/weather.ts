@@ -1,6 +1,8 @@
 // The page's weather: one canvas over the whole window. Snow piles up on anything marked
 // data-ledge, leaves and petals rest on it, rain splashes off it, and a shaken ledge sheds.
 // Shooting stars burst on ledges, and fireworks open wherever you click.
+import { cancelFrame, frame } from "motion/react";
+
 export type Season = "winter" | "blizzard" | "spring" | "rain" | "fireflies" | "autumn" | "starfall" | "aurora" | "fireworks";
 export const SEASONS: Season[] = ["winter", "blizzard", "spring", "rain", "fireflies", "autumn", "starfall", "aurora", "fireworks"];
 /** Weathers that need a dark sky. */
@@ -44,7 +46,7 @@ export class Weather {
   private season: Season = "winter";
   private level = 1; private target = 1;
   private pointer = { x: -999, y: -999, vx: 0, vy: 0 };
-  private last = 0; private frame = 0; private again = 0; private scroll = 0; private scan = 0;
+  private last = 0; private again = 0; private scroll = 0; private scan = 0;
   private off: (() => void)[] = [];
 
   constructor(private canvas: HTMLCanvasElement, private still: boolean) {
@@ -55,7 +57,10 @@ export class Weather {
       addEventListener(n, f, { passive: true }); this.off.push(() => removeEventListener(n, f));
     };
     on("resize", () => { this.resize(); if (still) this.once(); });
-    if (still) { on("scroll", () => this.once()); this.once(); return; }
+    if (still) {
+      const look = new ResizeObserver(() => { if (!this.fits()) this.once(); }); look.observe(canvas); this.off.push(() => look.disconnect());
+      on("scroll", () => this.once()); this.once(); return;
+    }
     on("pointermove", e => {
       const p = this.pointer;
       if (p.x > -900) { p.vx = p.vx * .5 + (e.clientX - p.x) * 30; p.vy = p.vy * .5 + (e.clientY - p.y) * 30; }
@@ -63,10 +68,11 @@ export class Weather {
     });
     on("pointerdown", e => this.target && this.burst(e.clientX, e.clientY, 9));
     this.scroll = scrollY; this.last = performance.now();
-    const loop = (now: number) => { this.frame = requestAnimationFrame(loop); this.tick(now); };
-    this.frame = requestAnimationFrame(loop);
+    // Last thing in each frame, once the windows have moved, so their snow moves with them.
+    frame.postRender(this.loop, true);
   }
-  destroy() { cancelAnimationFrame(this.frame); clearTimeout(this.again); this.off.forEach(f => f()); }
+  private loop = ({ timestamp }: { timestamp: number }) => this.tick(timestamp);
+  destroy() { cancelFrame(this.loop); clearTimeout(this.again); this.off.forEach(f => f()); }
 
   setSeason(s: Season) {
     if (s === this.season) return;
@@ -107,10 +113,13 @@ export class Weather {
   }
 
   private resize() {
-    this.W = innerWidth; this.H = innerHeight; this.dpr = Math.min(devicePixelRatio || 1, 1.75);
+    // The canvas's own size, not the window's: a scrollbar takes some of that.
+    this.W = this.canvas.clientWidth; this.H = this.canvas.clientHeight; this.dpr = Math.min(devicePixelRatio || 1, 1.75);
     this.canvas.width = this.W * this.dpr; this.canvas.height = this.H * this.dpr;
     this.scan = 0;
   }
+
+  private fits() { return this.W === this.canvas.clientWidth && this.H === this.canvas.clientHeight; }
 
   /** Finds the ledges on the page (they come and go) and where each one is now. */
   private measure(dt: number) {
@@ -325,12 +334,14 @@ export class Weather {
   }
 
   private tick(now: number) {
-    const dt = Math.min(.04, (now - this.last) / 1000); this.last = now;
+    const dt = Math.min(.04, Math.max(0, (now - this.last) / 1000)); this.last = now;
     if (!dt) return;
+    if (!this.fits()) this.resize();
     this.measure(dt); this.step(dt); this.draw();
   }
   /** Reduced motion: a still picture, redrawn only when the page moves. */
   private once() {
+    if (!this.fits()) this.resize();
     this.scan = 0; this.measure(0); this.draw();
     // Look again if a window is still on its way in.
     clearTimeout(this.again); if ([...this.ledges.values()].some(l => !l.here && l.y < this.H && l.y + l.h > 0)) this.again = window.setTimeout(() => this.once(), 120);
@@ -385,21 +396,21 @@ export class Weather {
   }
 
   private drawSnow(l: Ledge) {
-    const { c } = this, n = l.snow.length, s = l.snow;
+    const { c } = this, n = l.snow.length, s = l.snow, step = l.w / (n - 1);
     // Smoothed, thinning out over the rounded corners.
     const from = l.r * .28, over = l.r * .9 + 10;
     const at = (i: number) => {
       const h = ((s[i - 2] ?? s[i]) + (s[i - 1] ?? s[i]) * 2 + s[i] * 3 + (s[i + 1] ?? s[i]) * 2 + (s[i + 2] ?? s[i])) / 9;
-      const x = Math.min(i * STEP, l.w), e = Math.min(1, Math.max(0, (Math.min(x, l.w - x) - from) / over));
+      const x = i * step, e = Math.min(1, Math.max(0, (Math.min(x, l.w - x) - from) / over));
       return h * Math.sqrt(e * (2 - e));
     };
-    const bare = (i: number) => at(i) < .8 || this.covered(l, l.x + i * STEP, l.y);
+    const bare = (i: number) => at(i) < .8 || this.covered(l, l.x + i * step, l.y);
     let i = 0;
     while (i < n) {
       while (i < n && bare(i)) i++;
       const a = i; while (i < n && !bare(i)) i++;
       if (i - a < 2) continue;
-      const pt = (k: number) => { const x = Math.min(k * STEP, l.w); return [l.x + x, l.y + this.drop(l, x)] as const; };
+      const pt = (k: number) => { const x = k * step; return [l.x + x, l.y + this.drop(l, x)] as const; };
       const g = c.createLinearGradient(0, l.y - l.cap, 0, l.y + 4); g.addColorStop(0, "#FFFFFF"); g.addColorStop(.5, "#F7FAFF"); g.addColorStop(1, "#BFD0F2");
       c.beginPath(); let [px, py] = pt(a); c.moveTo(px, py + 1.5); py -= at(a) * .4; c.lineTo(px, py);
       for (let k = a + 1; k < i; k++) { const [x, base] = pt(k), y = base - at(k); c.quadraticCurveTo(px, py, (px + x) / 2, (py + y) / 2); px = x; py = y; }
