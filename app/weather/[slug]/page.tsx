@@ -7,6 +7,7 @@ import { Apple, SeasonIcon } from "@/components/Icons";
 import { Schema } from "@/components/Schema";
 import { SetSky } from "@/components/SetSky";
 import { weatherSchema } from "@/lib/schema";
+import { ON_SALE } from "@/lib/plans";
 import { NAME } from "@/lib/site";
 import { WEATHERS } from "@/lib/weathers";
 
@@ -34,7 +35,7 @@ export default async function Page({ params }: Props) {
           <section><h2>Make it yours</h2><ul>{w.yours.map(t => <li key={t}>{t}</li>)}</ul></section>
         </div>
         <p className="about">{w.name} is one of nine weathers in Tumblesky, an app for macOS 14 or later that lives in your menu bar. Pay once, from $15, and get all of them.</p>
-        <p className="act"><Link className="btn" href="/#pricing"><Apple />Get Tumblesky</Link></p>
+        <p className="act"><Link className="btn" href="/#pricing"><Apple />{ON_SALE ? "Get Tumblesky" : "Coming soon for Mac"}</Link></p>
         <nav className="others" aria-label="Other weathers"><h2>Eight more to try</h2><ul>{WEATHERS.filter(o => o !== w).map(o => <li key={o.slug}><Link href={`/weather/${o.slug}`}><SeasonIcon season={o.id} />{o.name}</Link></li>)}</ul></nav>
       </main>
       <Footer />

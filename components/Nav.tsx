@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import { ON_SALE } from "@/lib/plans";
 import { SEASON_NAMES, useSky } from "./Sky";
 import { SeasonIcon } from "./Icons";
 import { Picker } from "./Picker";
@@ -30,7 +31,7 @@ export function Nav() {
             </motion.div>)}
           </AnimatePresence>
         </div>
-        <Link className="btn small" href="/#pricing">Get the app</Link>
+        <Link className="btn small" href="/#pricing">{ON_SALE ? "Get the app" : "Coming soon"}</Link>
       </div>
     </header>
   );

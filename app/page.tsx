@@ -24,7 +24,7 @@ export default function Home() {
           <img src="/brand/logo.svg" alt="" width={300} height={300} />
           <h2>Let some weather in.</h2>
           <p>For macOS 14 Sonoma or later. It lives in your menu bar.</p>
-          {latest ? <a className="btn light" href="/download"><Apple />Download for Mac</a> : <><a className="btn light" href="#pricing"><Apple />Get your license</a><p className="soon">The download link will appear here at launch.</p></>}
+          {latest ? <a className="btn light" href="/download"><Apple />Download for Mac</a> : <><p className="btn light wait"><Apple />Coming soon for Mac</p><p className="soon">The download link will appear here at launch.</p></>}
           <p className="soon" id="contact">Questions or feedback? Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. We usually reply within one business day.</p>
         </section>
       </main>

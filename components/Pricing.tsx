@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { checkout, PLANS } from "@/lib/plans";
+import { checkout, ON_SALE, PLANS } from "@/lib/plans";
 import { Leaf } from "./Leaf";
 
 export function Pricing() {
@@ -22,9 +22,9 @@ export function Pricing() {
             <small>USD, once</small>
           </div>
           <p className="sub">{p.sub}</p>
-          <a className="btn big" href={checkout(p.id)}>Buy Tumblesky · ${p.price} USD</a>
+          {ON_SALE ? <a className="btn big" href={checkout(p.id)}>Buy Tumblesky · ${p.price} USD</a> : <p className="btn big wait">Coming soon</p>}
           <ul><li>Every season, every toy</li><li>Free updates within this major version</li><li>License key by email after checkout</li><li>Move it to a new Mac any time</li></ul>
-          <p className="fine">Payments are handled securely by Dodo Payments, our merchant of record.</p>
+          <p className="fine">{!ON_SALE && "You’ll be able to buy it here at launch. "}Payments are handled securely by Dodo Payments, our merchant of record.</p>
         </div>
       </div>
     </section>

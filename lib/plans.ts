@@ -4,4 +4,6 @@ export const PLANS = [
   { name: "5 Macs", sub: "Personal license for 5 Macs", price: 57, id: "pdt_0Ntzg4idfgaKB4HXtd9j6" },
   { name: "Unlimited", sub: "License for unlimited Macs", price: 99, id: "pdt_0Ntzg4ji8ipRDdDQhvrSh" },
 ];
+/** Turns true by itself when the app's release script adds release.json. */
+export const ON_SALE = process.env.ON_SALE === "yes";
 export const checkout = (id: string) => `https://checkout.dodopayments.com/buy/${id}?quantity=1`;

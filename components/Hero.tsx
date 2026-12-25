@@ -1,4 +1,5 @@
 "use client";
+import { ON_SALE } from "@/lib/plans";
 import { useEffect, useRef, useState } from "react";
 import { animate, motion, useMotionValue, useReducedMotion, type MotionValue } from "motion/react";
 import { SEASONS } from "@/lib/weather";
@@ -86,7 +87,7 @@ export function Hero() {
       <div className="skies" aria-hidden>{SEASONS.map(s => <i key={s} className={`sky-${s}`} />)}<Behind page /></div>
       <Tumble />
       <motion.p {...rise(.75)}>Tumblesky brings nine kinds of weather to your Mac desktop. Snow piles up on your windows, leaves wait to be swept, and fireworks open where you click.</motion.p>
-      <motion.div className="cta" {...rise(.9)}><a className="btn light" href="#pricing"><Apple />Get Tumblesky</a><a className="btn ghost" href="#play">See what it does</a></motion.div>
+      <motion.div className="cta" {...rise(.9)}><a className="btn light" href="#pricing"><Apple />{ON_SALE ? "Get Tumblesky" : "Coming soon for Mac"}</a><a className="btn ghost" href="#play">See what it does</a></motion.div>
       <motion.div {...rise(1.05)} className="stage"><Desk /></motion.div>
       <motion.p className="hint" {...rise(1.5)}>Go on, play. Try all nine, drag a window, poke the leaf.</motion.p>
     </section>

@@ -3,6 +3,8 @@ import { release } from "./lib/site";
 
 const config: NextConfig = {
   poweredByHeader: false,
+  // On sale once there is a release to download. Until then the buttons say "Coming soon".
+  env: { ON_SALE: release() ? "yes" : "" },
   async redirects() {
     const latest = release();
     return [

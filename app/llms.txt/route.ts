@@ -12,7 +12,7 @@ export function GET() {
 
 - Runs on: macOS 14 Sonoma or later, Apple silicon and Intel
 - Price: one-time purchase, no subscription. ${PLANS.map(p => `${p.name} $${p.price}`).join(", ")} (USD)
-- Status: ${latest ? `version ${latest.version}, download at ${SITE}/download` : "not released yet; the download link will appear on the website at launch"}
+- Status: ${latest ? `version ${latest.version}, download at ${SITE}/download` : "coming soon. It is not on sale or available to download yet; both will be on the website at launch"}
 
 ## Weather
 
