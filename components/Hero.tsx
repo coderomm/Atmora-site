@@ -5,12 +5,12 @@ import { animate, motion, useMotionValue, useReducedMotion, type MotionValue } f
 import { SEASONS } from "@/lib/weather";
 import { useSky } from "./Sky";
 import { Behind } from "./Behind";
+import { Dock } from "./Dock";
 import { Picker } from "./Picker";
 import { Apple, SeasonIcon } from "./Icons";
 import { Leaf } from "./Leaf";
 
 const TITLE = ["Weather", "you can", "play with."];
-const DOCK = ["SuperGitSight", "MilestoneClip", "CodeClip", "Tumblesky", "Collabydraw", "Shopify"];
 
 function Tumble() {
   let n = 0;
@@ -72,9 +72,7 @@ function Desk() {
             <button type="button" className="btn small" onClick={() => { shake(nx); setPlayed(true); }}>Go on, shake it</button>
           </motion.div>
         </div>
-        <div className="dock" data-ledge="12" data-r="22" data-z="1" aria-hidden>
-          {DOCK.map(n => <span key={n} data-name={n}><img src={n === "Tumblesky" ? "/brand/icon.svg" : `/brand/dock/${n.toLowerCase()}.webp`} alt="" width={52} height={52} /></span>)}
-        </div>
+        <Dock />
       </div>
     </div>
   );
