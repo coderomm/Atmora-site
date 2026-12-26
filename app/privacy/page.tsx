@@ -24,7 +24,7 @@ export default function Page() {
 
       <h2>This website</h2>
       <ul>
-        <li><strong>Visits.</strong> We may count visits, which pages are read and which buttons are pressed, using PostHog, without cookies or anything else saved in your browser. License keys and email addresses are never part of it. There are no advertising trackers.</li>
+        <li><strong>Visits.</strong> We count visits, which pages are read and which buttons are pressed, using PostHog, without cookies or anything else saved in your browser. License keys and email addresses are never part of it. There are no advertising trackers.</li>
         <li><strong>Your country.</strong> Our host, Vercel, works out your country from your internet address so we can show the right price. We don’t keep it with anything that identifies you.</li>
         <li><strong>Where you came from.</strong> If you buy, the site or link that brought you here (for example “youtube”) is saved with the order, so we know what works.</li>
         <li><strong>Small reminders.</strong> If you close the offer or the email box, your browser remembers that so they stay closed. This never leaves your device.</li>
