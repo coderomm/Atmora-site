@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: SITE, lastModified: UPDATED, images: [`${SITE}/opengraph-image.png`] },
     ...WEATHERS.map(w => ({ url: `${SITE}/weather/${w.slug}`, lastModified: UPDATED, images: [`${SITE}/media/og-${w.slug}.jpg`],
       videos: [{ title: `${w.name} in Tumblesky`, description: w.description, thumbnail_loc: `${SITE}/media/og-${w.slug}.jpg`, content_loc: `${SITE}/media/year-${w.id}.mp4`, duration: 8 }] })),
-    { url: `${SITE}/guides`, lastModified: UPDATED }, ...GUIDES.map(g => ({ url: `${SITE}/guides/${g.slug}`, lastModified: g.date })),
+    { url: `${SITE}/guides`, lastModified: UPDATED }, ...GUIDES.map(g => ({ url: `${SITE}/guides/${g.slug}`, lastModified: g.updated })),
     { url: `${SITE}/terms`, lastModified: "2026-12-13" }, { url: `${SITE}/privacy`, lastModified: "2026-12-13" },
   ];
 }
