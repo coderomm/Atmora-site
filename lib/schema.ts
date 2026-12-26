@@ -28,3 +28,7 @@ export const guideSchema = (g: Guide) => { const url = `${SITE}/guides/${g.slug}
   { "@type": "BreadcrumbList", itemListElement: [[NAME, SITE], ["Guides", `${SITE}/guides`], [g.title, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
   ...(g.faq.length ? [{ "@type": "FAQPage", "@id": `${url}#questions`, mainEntity: g.faq.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
 ] }; };
+export const installSchema = (name: string, description: string) => { const url = `${SITE}/install`; return { "@context": "https://schema.org", "@graph": [
+  { "@type": "WebPage", "@id": url, url, name, description, inLanguage: "en", dateModified: UPDATED, about: { "@id": app }, isPartOf: { "@id": `${SITE}/#site` } },
+  { "@type": "BreadcrumbList", itemListElement: [[NAME, SITE], ["How to install", url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
+] }; };
