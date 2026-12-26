@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: { title, description: SUMMARY, type: "website", siteName: NAME, locale: "en_US", url: "/" }, twitter: { card: "summary_large_image", title, description: SUMMARY },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   // Set these where the site is hosted, once the search consoles hand out their codes.
-  verification: { google: process.env.GOOGLE_SITE_VERIFICATION, other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined },
+  verification: { other: { "msvalidate.01": "A1791258E7E5F36F10194EF0F7365556" } },
 };
 export const viewport: Viewport = { themeColor: "#2E4488" };
 
