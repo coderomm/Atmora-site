@@ -1,6 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { Letter } from "@/components/Letter";
 import { Nav } from "@/components/Nav";
+import { Bar, OfferProvider } from "@/components/Offer";
+import { HIDE_BAR } from "@/lib/bar";
 import { Sky } from "@/components/Sky";
 import { NAME, SITE, SUMMARY } from "@/lib/site";
 import "./globals.css";
@@ -18,5 +21,5 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#2E4488" };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <html lang="en" data-season="winter" className={nunito.variable}><body><Sky><Nav />{children}</Sky></body></html>;
+  return <html lang="en" data-season="winter" className={nunito.variable} suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: HIDE_BAR }} /></head><body><OfferProvider><Sky><Bar /><Nav />{children}<Letter /></Sky></OfferProvider></body></html>;
 }

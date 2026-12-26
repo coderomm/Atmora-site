@@ -13,7 +13,7 @@ const guide: Guide = { slug: "tumblesky-vs-flurry", group: "Compare", short: "Tu
       <Table head={["", "Tumblesky", "Flurry"]} rows={[
         ["Available", "Coming soon", "Now, version 1.7"],
         ["One Mac", "$15, once", "$6.99, once. Usually $10"],
-        ["Five Macs", "$57, once", "$7.99, once. Usually $12"],
+        ["Five Macs", "$36, once", "$7.99, once. Usually $12"],
         ["Try it first", "No trial announced", "30 seconds of snow on your own desktop"],
         ["Needs", "macOS 14", "macOS 14"],
         ["Weather", "Nine kinds", "Snow, including a blizzard style, plus autumn and rain"],

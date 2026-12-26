@@ -29,7 +29,7 @@ const guide: Guide = { slug: "tumblesky-vs-fallette", group: "Compare", short: "
       <ul>
         <li><b>You want company.</b> Pets with wardrobes are the heart of it. Tumblesky’s fox comes and goes when it pleases, and you can’t dress it.</li>
         <li><b>You’d like to look before you pay.</b> All six themes run in the preview window. The license is what moves them onto your real desktop.</li>
-        <li><b>You have several Macs.</b> Its bigger license costs $8.99 at the moment. Three Macs with Tumblesky cost $37.</li>
+        <li><b>You have several Macs.</b> Its bigger license costs $8.99 at the moment. Three Macs with Tumblesky cost $24.</li>
         <li><b>You keep widgets on your desktop.</b> Snow and leaves settle on them in Fallette. In Tumblesky they don’t.</li>
         <li><b>You want art with a style of its own.</b> Paper craft may be reason enough.</li>
       </ul>
