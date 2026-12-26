@@ -234,12 +234,16 @@ h1 .line > span { display: inline-block; will-change: transform; }
 .guide .asked div + div { margin-top: 26px; } .guide .asked p { margin: 6px 0 0; }
 .shot img { display: block; width: 100%; height: auto; border-radius: 18px; } .shot figcaption { margin-top: 10px; font-size: 16px; color: var(--muted); }
 
-/* The launch offer: one line above the menu, which moves down to make room */
-.offer-bar { position: fixed; inset: 0 0 auto; height: 40px; z-index: 41; display: flex; align-items: center; justify-content: center; padding: 0 44px; background: #1A2860; color: #fff; font-size: 15px; line-height: 1.2; }
-.offer-bar a { display: flex; align-items: center; gap: 9px; height: 100%; color: inherit; text-decoration: none; white-space: nowrap; } .offer-bar b { font-weight: 800; color: #FFD0A8; } .offer-bar a:hover b { text-decoration: underline; }
-.offer-bar button, .letter .shut { position: absolute; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; } .offer-bar button { right: 4px; top: 0; opacity: .8; } .offer-bar button:hover { opacity: 1; }
-[data-nobar] .offer-bar { display: none; } html:not([data-nobar]) .nav { top: 52px; }
-.nav { transition: top .3s var(--out); }
+/* The launch offer: a strip of paper above the menu, and above the snow. It fades out on the way down the page and back in on the way up. */
+.offer-bar { position: fixed; inset: 0 0 auto; height: 44px; z-index: 51; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 48px; background: #FFFAF2; color: #2B2A3A; font-size: 15px; font-weight: 700; line-height: 1.2; white-space: nowrap; box-shadow: 0 1px 0 rgba(120,60,20,.12); transition: opacity .3s, transform .4s var(--out), visibility 0s; }
+.offer-bar small { font-size: 14px; font-weight: 600; color: #5F5D74; }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; border: 1.5px dashed #DE8A57; border-radius: 99px; background: #fff; color: #A3491A; font-weight: 800; font-size: 14px; } button.chip { letter-spacing: .04em; transition: background .2s; } button.chip:hover { background: #FFF0E3; }
+.offer-bar .go { display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 4px; color: #A3491A; font-weight: 800; text-decoration: none; } .go::after { content: ""; position: absolute; inset: 0; } button.chip, .offer-bar .shut { z-index: 1; } button.chip { position: relative; } .offer-bar .slim { display: none; } .go svg { transition: translate .3s var(--out); } .go:hover svg { translate: 4px 0; } .go:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.offer-bar .shut, .letter .shut { position: absolute; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; } .offer-bar .shut { right: 6px; top: 2px; color: #5F5D74; } .offer-bar .shut:hover { color: #2B2A3A; }
+[data-nobar] .offer-bar { display: none; } [data-down] .offer-bar { opacity: 0; visibility: hidden; transform: translateY(-100%); transition-delay: 0s, 0s, .4s; }
+html:not([data-nobar], [data-down]) .nav { top: 56px; }
+.nav { transition: top .4s var(--out); }
+@media (prefers-reduced-motion: reduce) { [data-down] .offer-bar { transform: none; } }
 
 .price { align-items: flex-end; } .price > span { margin: 0 2px 58px 0; } .price del { align-self: flex-end; font-size: 34px; letter-spacing: -.03em; color: var(--muted); opacity: .75; margin: 0 14px 15px 0; text-decoration-thickness: 3px; } .price[data-long=true] b { font-size: 78px; } .price[data-long=true] > span { margin-bottom: 34px; font-size: 32px; } .price[data-long=true] del { font-size: 26px; margin-bottom: 10px; } .price[data-long=true] small { margin-bottom: 10px; }
 .early { margin: -6px 0 20px; font-size: 16px; } .early b { color: #A3491A; } .early i { display: block; height: 8px; margin: 9px auto 0; max-width: 300px; border-radius: 9px; background: linear-gradient(90deg, #E8743A var(--used), rgba(43,42,58,.1) 0); }
@@ -251,7 +255,8 @@ h1 .line > span { display: inline-block; will-change: transform; }
 .letter h2 { font-size: 24px; letter-spacing: -.02em; line-height: 1.15; text-align: left; padding-right: 34px; } .letter > p { margin: 8px 0 16px; font-size: 16px; color: var(--muted); } .letter .shut { right: 10px; top: 10px; color: var(--muted); } .letter .shut:hover { background: rgba(43,42,58,.07); } .letter .signup p { padding-left: 4px; }
 .thanks ol { list-style: decimal; padding-left: 24px; margin: 20px 0; } .thanks li { margin: 8px 0; } .key { display: grid; justify-items: start; gap: 12px; margin: 22px 0; padding: 20px; border-radius: 18px; background: #EEF2FC; } .key code { font: 700 16px/1.4 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; -webkit-user-select: text; user-select: text; }
 @media (max-width: 700px) {
-  .offer-bar { font-size: 13.5px; padding: 0 40px 0 12px; } .offer-bar a { gap: 6px; } .letter { right: 12px; left: 12px; bottom: 12px; width: auto; max-width: none; padding: 20px 18px 16px; }
+  .offer-bar { gap: 8px; font-size: 14px; padding: 0 42px 0 12px; } .offer-bar .wide, .offer-bar .go span, .offer-bar small { display: none; } .offer-bar .slim { display: inline; } .chip { padding: 0 10px; font-size: 13px; } .offer-bar .go { padding: 0 8px; } .offer-bar .shut { right: 2px; } .letter { right: 12px; left: 12px; bottom: 12px; width: auto; max-width: none; padding: 20px 18px 16px; }
   .price b { font-size: 92px; } .price > span { margin-bottom: 46px; font-size: 34px; } .price del { font-size: 26px; margin: 0 10px 12px 0; } .price small { margin-left: 7px; font-size: 14px; } .price[data-long=true] b { font-size: 60px; } .price[data-long=true] > span { margin-bottom: 26px; font-size: 26px; } .price[data-long=true] del { font-size: 21px; margin-bottom: 8px; }
 }
+@media (max-width: 350px) { .offer-bar .go svg { display: none; } }
 @media (max-width: 420px) { .signup { grid-template-columns: 1fr; } }
