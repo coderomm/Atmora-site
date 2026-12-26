@@ -7,6 +7,7 @@ import { Apple } from "@/components/Icons";
 import { Play } from "@/components/Play";
 import { Pricing } from "@/components/Pricing";
 import { Schema } from "@/components/Schema";
+import { Waitlist } from "@/components/Waitlist";
 import { Year } from "@/components/Year";
 import { homeSchema } from "@/lib/schema";
 import { EMAIL, release } from "@/lib/site";
@@ -24,7 +25,7 @@ export default function Home() {
           <img src="/brand/logo.svg" alt="" width={300} height={300} />
           <h2>Let some weather in.</h2>
           <p>For macOS 14 Sonoma or later. It lives in your menu bar.</p>
-          {latest ? <a className="btn light" href="/download"><Apple />Download for Mac</a> : <><p className="btn light wait"><Apple />Coming in January</p><p className="soon">The download link will appear here at launch.</p></>}
+          {latest ? <a className="btn light" href="/download"><Apple />Download for Mac</a> : <Waitlist from="end" />}
           <p className="soon" id="contact">Questions or feedback? Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. We usually reply within one business day.</p>
         </section>
       </main>

@@ -1,20 +1,21 @@
 "use client";
-import { createContext, useContext, useEffect, useRef, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { EARLY, ON_SALE, type Plan } from "@/lib/plans";
 import { SITE } from "@/lib/site-url";
 import { source, start, track } from "@/lib/track";
 
-type Offer = { ready: boolean; country: string | null; left: number | null; early: boolean; mail: boolean };
-const FIRST: Offer = { ready: false, country: null, left: null, early: true, mail: false };
+type Offer = { ready: boolean; country: string | null; left: number | null; early: boolean; mail: boolean; joined: number | null; count: (joined: number | null) => void };
+const FIRST: Offer = { ready: false, country: null, left: null, early: true, mail: false, joined: null, count: () => {} };
 const Ctx = createContext<Offer>(FIRST);
 export const useOffer = () => useContext(Ctx);
 /** Knows the visitor's country and whether early-bird places are left. Everyone sees US prices until that arrives. */
 export function OfferProvider({ children }: { children: React.ReactNode }) {
   const [offer, set] = useState<Offer>(FIRST);
-  useEffect(() => { start(); fetch("/api/offer").then(r => r.json()).then(d => set({ ...d, ready: true })).catch(() => set(o => ({ ...o, ready: true }))); }, []);
-  return <Ctx value={offer}>{children}</Ctx>;
+  useEffect(() => { start(); fetch("/api/offer").then(r => r.json()).then(d => set(o => ({ ...o, ...d, ready: true }))).catch(() => set(o => ({ ...o, ready: true }))); }, []);
+  const count = useCallback((joined: number | null) => { if (joined !== null) set(o => ({ ...o, joined })); }, []);
+  return <Ctx value={useMemo(() => ({ ...offer, count }), [offer, count])}>{children}</Ctx>;
 }
 /** Dodo's checkout, with the early-bird code already in place and the channel the buyer came from. */
 export function checkout(plan: Plan, offer: Offer) {
@@ -55,7 +56,7 @@ export function Bar() {
         {left !== null && <small>{left} of {EARLY.seats} left</small>}
       </> : <>
         <p><span className="wide">Opening in January, with a</span><span className="slim">A</span> third off for the</p>
-        <span className="chip">first {EARLY.seats} buyers</span>
+        <span className="chip"><span className="wide">first {EARLY.seats} on the waitlist</span><span className="slim">first {EARLY.seats} to join</span></span>
       </>}
       <Link className="go" href="/#pricing" onClick={() => track("offer_bar_clicked")}><span>{ON_SALE ? "Get it" : "See the price"}</span><svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 7h10M8 3l4 4-4 4" /></svg></Link>
       <button type="button" className="shut" onClick={close} aria-label="Close this offer"><svg viewBox="0 0 12 12" width="11" height="11" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><path d="m2 2 8 8M10 2l-8 8" /></svg></button>

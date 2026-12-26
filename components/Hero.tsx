@@ -9,6 +9,7 @@ import { Dock } from "./Dock";
 import { Picker } from "./Picker";
 import { Apple, SeasonIcon } from "./Icons";
 import { Leaf } from "./Leaf";
+import { Waitlist } from "./Waitlist";
 
 const TITLE = ["Weather", "you can", "play with."];
 
@@ -85,7 +86,7 @@ export function Hero() {
       <div className="skies" aria-hidden>{SEASONS.map(s => <i key={s} className={`sky-${s}`} />)}<Behind page /></div>
       <Tumble />
       <motion.p {...rise(.75)}>Tumblesky brings nine kinds of weather to your Mac desktop. Snow piles up on your windows, leaves wait to be swept, and fireworks open where you click.</motion.p>
-      <motion.div className="cta" {...rise(.9)}><a className="btn light" href="#pricing"><Apple />{ON_SALE ? "Get Tumblesky" : "Coming in January"}</a><a className="btn ghost" href="#play">See what it does</a></motion.div>
+      <motion.div className="cta" {...rise(.9)}>{ON_SALE ? <a className="btn light" href="#pricing"><Apple />Get Tumblesky</a> : <Waitlist from="hero" id="waitlist" />}<a className="btn ghost" href="#play">See what it does</a></motion.div>
       <motion.div {...rise(1.05)} className="stage"><Desk /></motion.div>
       <motion.p className="hint" {...rise(1.5)}>Go on, play. Try all nine, drag a window, poke the leaf.</motion.p>
     </section>

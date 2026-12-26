@@ -30,11 +30,11 @@ export function Pricing() {
           </div>
           <p className="sub">{p.sub}</p>
           {offer.early && <div className="early">
-            <p><b>Early-bird price</b> {counted ? `${offer.left} of ${EARLY.seats} places left` : `for the first ${EARLY.seats} buyers`}</p>
+            <p><b>Early-bird price</b> {counted ? `${offer.left} of ${EARLY.seats} places left` : ON_SALE ? "while places last" : `for the first ${EARLY.seats} on the waitlist`}</p>
             {counted && <i aria-hidden style={{ "--used": `${100 - (offer.left! / EARLY.seats) * 100}%` } as React.CSSProperties} />}
           </div>}
           {ON_SALE ? <><a className="btn big" href={checkout(p, offer)} onClick={() => track("buy_clicked", { plan: p.name, country: offer.country ?? "" })}>Buy for {cost.sign}{now}</a><ToMac /></>
-            : offer.mail ? <SignUp from="pricing" button="Tell me at launch" /> : <p className="btn big wait">Coming in January</p>}
+            : offer.mail || !offer.ready ? <SignUp from="pricing" button="Join the waitlist" /> : <p className="btn big wait">Coming in January</p>}
           <ul><li>All nine weathers, every toy, 18 wallpapers</li><li>Free updates within this major version</li><li>License key by email after checkout</li><li>Move it to a new Mac any time</li></ul>
           <p className="fine">{cost.note} Payments are handled securely by Dodo Payments, our merchant of record.</p>
         </div>
