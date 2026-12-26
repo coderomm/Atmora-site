@@ -377,7 +377,7 @@ export class Weather {
     for (const b of bits) {
       if (b.y < -40 || b.y > H + 40) continue;
       if (b.kind === "rain") {
-        c.globalAlpha = b.alpha * (.28 + b.depth * .44); c.strokeStyle = "#DCE8FF"; c.lineWidth = .8 + b.depth * 1.1;
+        c.globalAlpha = b.alpha * (.45 + b.depth * .45); c.strokeStyle = "#DCE8FF"; c.lineWidth = 1 + b.depth * 1.3;
         const k = b.size / Math.hypot(b.vx, b.vy || 1); c.beginPath(); c.moveTo(b.x, b.y); c.lineTo(b.x - b.vx * k, b.y - b.vy * k); c.stroke(); continue;
       }
       if (b.kind === "fireflies") {
