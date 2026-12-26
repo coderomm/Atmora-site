@@ -36,7 +36,7 @@ export default async function Page({ params }: Props) {
           <section><h2>Make it yours</h2><ul>{w.yours.map(t => <li key={t}>{t}</li>)}</ul></section>
         </div>
         <p className="about">{w.name} is one of nine weathers in Tumblesky, an app for macOS 14 or later that lives in your menu bar. Pay once, from $15, and get all of them.</p>
-        <p className="act"><Link className="btn" href="/#pricing"><Apple />{ON_SALE ? "Get Tumblesky" : "Coming in January"}</Link></p>
+        <p className="act"><Link className="btn" href={ON_SALE ? "/#pricing" : "/#waitlist"}><Apple />{ON_SALE ? "Get Tumblesky" : "Join the waitlist"}</Link></p>
         <nav className="others" aria-label="Good to know"><h2>Good to know</h2><ul>{w.guides.map(s => guide(s)).filter(g => !!g).map(g => <li key={g.slug}><Link href={`/guides/${g.slug}`}>{g.title}</Link></li>)}</ul></nav>
         <nav className="others" aria-label="Other weathers"><h2>Eight more to try</h2><ul>{WEATHERS.filter(o => o !== w).map(o => <li key={o.slug}><Link href={`/weather/${o.slug}`}><SeasonIcon season={o.id} />{o.name}</Link></li>)}</ul></nav>
       </main>

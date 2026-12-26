@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { Count } from "@/components/Count";
 import { Letter } from "@/components/Letter";
 import { Nav } from "@/components/Nav";
 import { Bar, OfferProvider } from "@/components/Offer";
@@ -21,5 +22,5 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#2E4488" };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <html lang="en" data-season="winter" className={nunito.variable} suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: HIDE_BAR }} /></head><body><OfferProvider><Sky><Bar /><Nav />{children}<Letter /></Sky></OfferProvider></body></html>;
+  return <html lang="en" data-season="winter" className={nunito.variable} suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: HIDE_BAR }} /></head><body><OfferProvider><Sky><Bar /><Nav />{children}<Count /><Letter /></Sky></OfferProvider></body></html>;
 }

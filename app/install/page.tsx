@@ -21,7 +21,7 @@ export default function Page() {
         <header><h1>{title}</h1>
         <p>Five short steps, and then it snows. You need a Mac with macOS 14 Sonoma or later.</p>
         {ON_SALE ? <p className="get"><Download from="install" /><Link href="/#pricing">Need a key? See the plans</Link></p>
-          : <p className="aside">Tumblesky opens in January, so there’s nothing to download yet. This is how it will go. <Link href="/#pricing">See the plans</Link></p>}
+          : <p className="aside">Tumblesky opens in January, so there’s nothing to download yet. This is how it will go. <Link href="/#waitlist">Join the waitlist</Link></p>}
         <ToMac page="/install" /></header>
         <ol className="how">
           <Step n={1} title="Download it" pic={<DownloadPic />}>

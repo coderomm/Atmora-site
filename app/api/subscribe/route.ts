@@ -1,4 +1,6 @@
 import { headers } from "next/headers";
+import { EARLY } from "@/lib/plans";
+import { shown, waiting } from "@/lib/waitlist";
 /** Adds an email address to the launch list in Resend. */
 const seen = new Map<string, number[]>();
 export async function POST(req: Request) {
@@ -16,6 +18,6 @@ export async function POST(req: Request) {
   const segment = process.env.RESEND_SEGMENT_ID;
   const r = await fetch("https://api.resend.com/contacts", { method: "POST", headers: { authorization: `Bearer ${key}`, "content-type": "application/json" }, body: JSON.stringify({ email, unsubscribed: false, ...(segment && { segments: [{ id: segment }] }) }), signal: AbortSignal.timeout(6000) }).catch(() => null);
   // Someone already on the list hears the same thing as someone new.
-  if (r?.ok || r?.status === 409) return Response.json({ ok: true });
+  if (r?.ok || r?.status === 409) { const n = await waiting(true); return Response.json({ ok: true, joined: shown(n), saved: n === null ? null : n <= EARLY.seats }); }
   return Response.json({ ok: false }, { status: 502 });
 }

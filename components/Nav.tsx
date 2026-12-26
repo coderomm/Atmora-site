@@ -31,7 +31,7 @@ export function Nav() {
             </motion.div>)}
           </AnimatePresence>
         </div>
-        <Link className="btn small" href="/#pricing">{ON_SALE ? "Get the app" : "See the price"}</Link>
+        <Link className="btn small" href={ON_SALE ? "/#pricing" : "/#waitlist"} onClick={() => document.querySelector<HTMLInputElement>("#waitlist input")?.focus({ preventScroll: true })}>{ON_SALE ? "Get the app" : "Join the waitlist"}</Link>
       </div>
     </header>
   );
