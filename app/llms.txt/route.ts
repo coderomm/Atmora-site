@@ -34,6 +34,7 @@ ${FAQ.map(f => `### ${f.q}\n\n${f.a}`).join("\n\n")}
 ## More
 
 - [Home](${SITE})
+- [How to install and remove it](${SITE}/install)
 - [Contact](${SITE}/#contact)
 - [Terms and refunds](${SITE}/terms)
 - [Privacy](${SITE}/privacy)

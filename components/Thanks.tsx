@@ -24,8 +24,9 @@ export function Thanks() {
       <ol>
         <li><a href="/download" onClick={() => track("download_clicked", { from: "thanks" })}>Download Tumblesky</a> on your Mac.</li>
         <li>Move it to Applications and open it.</li>
-        <li>Paste your key and press Unlock.</li>
+        <li>Click the leaf at the top of your screen, choose <b>Unlock Tumblesky…</b>, then paste your key.</li>
       </ol>
+      <p><Link href="/install">See each step with pictures</Link></p>
       <ToMac />
       <p>The key is in your email too, so keep that message. Need a hand? Use the contact link at the bottom of this page.</p>
     </>
