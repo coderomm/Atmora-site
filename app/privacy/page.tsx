@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
-export const metadata: Metadata = { title: "Privacy Policy", description: "What little information is involved in buying and using Tumblesky, the weather app for Mac. No tracking, no analytics, no screen access.", alternates: { canonical: "/privacy" } };
+export const metadata: Metadata = { title: "Privacy Policy", description: "What little information is involved in buying and using Tumblesky, the weather app for Mac. No tracking in the app, no cookies on the website, no screen access.", alternates: { canonical: "/privacy" } };
 /* eslint-disable react/no-unescaped-entities */
 export default function Page() {
   return (
     <>
       <main className="paper" data-weather=".3"><article className="doc" data-ledge="16" data-r="30">
       <h1>Privacy Policy</h1>
-      <p><em>Effective 13 December 2026</em></p>
+      <p><em>Effective 26 December 2026</em></p>
 
       <p>Tumblesky is built to be private. This page explains what little information is involved in buying and using it.</p>
 
@@ -21,6 +21,17 @@ export default function Page() {
         <li><strong>Snowy cards.</strong> If you choose to email a snow card, it is handed to your own mail app; we never see it.</li>
       </ul>
       <p>The app contains no analytics, advertising or tracking.</p>
+
+      <h2>This website</h2>
+      <ul>
+        <li><strong>Visits.</strong> We may count visits, which pages are read and which buttons are pressed, using PostHog, without cookies or anything else saved in your browser. License keys and email addresses are never part of it. There are no advertising trackers.</li>
+        <li><strong>Your country.</strong> Our host, Vercel, works out your country from your internet address so we can show the right price. We don’t keep it with anything that identifies you.</li>
+        <li><strong>Where you came from.</strong> If you buy, the site or link that brought you here (for example “youtube”) is saved with the order, so we know what works.</li>
+        <li><strong>Small reminders.</strong> If you close the offer or the email box, your browser remembers that so they stay closed. This never leaves your device.</li>
+      </ul>
+
+      <h2>Email list</h2>
+      <p>If you give us your email, we use it to tell you about the launch, new versions and offers, about once a month. The list is kept with Resend. Every message has an unsubscribe link, and you can ask us to delete your address at any time.</p>
 
       <h2>Purchases</h2>
       <p>Payments are processed by Dodo Payments, our merchant of record. They collect the details needed to take payment and send your license key (such as your name, email and billing country) under their own privacy policy. We receive your email and order details so we can provide support. We never see or store your card details.</p>

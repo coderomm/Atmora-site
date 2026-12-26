@@ -31,7 +31,7 @@ export function Nav() {
             </motion.div>)}
           </AnimatePresence>
         </div>
-        <Link className="btn small" href="/#pricing">{ON_SALE ? "Get the app" : "Coming soon"}</Link>
+        <Link className="btn small" href="/#pricing">{ON_SALE ? "Get the app" : "See the price"}</Link>
       </div>
     </header>
   );

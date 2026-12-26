@@ -7,7 +7,7 @@ export default function Page() {
     <>
       <main className="paper" data-weather=".3"><article className="doc" data-ledge="16" data-r="30">
       <h1>Terms of Service</h1>
-      <p><em>Effective 13 December 2026</em></p>
+      <p><em>Effective 26 December 2026</em></p>
 
       <p>These terms cover your purchase and use of Tumblesky, a macOS desktop app (“the app”). By buying or using the app you agree to them.</p>
 
@@ -19,12 +19,11 @@ export default function Page() {
         <li><strong>1 Mac</strong> — one activated Mac</li>
         <li><strong>3 Macs</strong> — up to three activated Macs</li>
         <li><strong>5 Macs</strong> — up to five activated Macs</li>
-        <li><strong>Unlimited</strong> — any number of Macs you own or use</li>
       </ul>
       <p>A license is personal to the buyer. You may move a seat from one Mac to another with “Deactivate this Mac” in the app. You may not resell, share publicly or redistribute license keys.</p>
 
       <h2>3. Price and payment</h2>
-      <p>Prices are shown on the <a href="/#pricing">pricing section</a> in US dollars. Charges are one-time for the selected plan. Payments are processed by Dodo Payments, which acts as merchant of record and handles payment, invoicing and applicable sales tax or VAT. Dodo Payments’ <a href="https://dodopayments.com/buyer-terms">buyer terms</a> also apply to your purchase.</p>
+      <p>Prices are shown on the <a href="/#pricing">pricing section</a> before any tax. They can differ by country, using the billing country you give at checkout, and are charged in your currency where possible; the checkout page shows the final amount before you pay. Charges are one-time for the selected plan. Launch and other discount codes last until their stated number of uses or end date, can’t be exchanged for money, and don’t apply to earlier purchases. Payments are processed by Dodo Payments, which acts as merchant of record and handles payment, invoicing and applicable sales tax or VAT. Dodo Payments’ <a href="https://dodopayments.com/buyer-terms">buyer terms</a> also apply to your purchase.</p>
 
       <h2>4. Delivery</h2>
       <p>Your license key is sent by email to the address used at checkout, normally within a few minutes. The app can be downloaded from this website.</p>
