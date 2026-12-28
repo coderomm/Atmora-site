@@ -10,3 +10,5 @@ export const MAKER = {
     { name: "GitHub", href: "https://github.com/coderomm" },
   ],
 } as const;
+/** The app's own public page on GitHub: help, changelog, bug reports and ideas. No code. */
+export const REPO = "https://github.com/coderomm/tumblesky";

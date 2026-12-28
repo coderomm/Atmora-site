@@ -6,6 +6,7 @@ import { Schema } from "@/components/Schema";
 import { DownloadPic, KeyPic, MenuPic, MovePic, OpenPic, Step } from "@/components/Steps";
 import { ToMac } from "@/components/ToMac";
 import { ON_SALE } from "@/lib/plans";
+import { REPO } from "@/lib/maker";
 import { installSchema } from "@/lib/schema";
 import { EMAIL, NAME } from "@/lib/site";
 const title = "How to install Tumblesky on your Mac", description = "Download Tumblesky, move it to Applications, open it and paste your key. Five short steps, with help if something gets stuck. For macOS 14 or later.";
@@ -52,6 +53,7 @@ export default function Page() {
           <div><h3>My key doesn’t work</h3><p>Copy the whole key from the email, without the words around it. If it’s already on as many Macs as your plan allows, free one first: on a Mac you no longer need it on, open Tumblesky’s Settings and choose <b>Deactivate on this Mac</b>, under Licence.</p></div>
           <div><h3>No email with a key</h3><p>Look in your spam folder. If it isn’t there after a few minutes, <a href={`mailto:${EMAIL}`}>write to us</a> from the address you bought it with.</p></div>
           <div><h3>I’m on my phone</h3><p>Tumblesky is only for Macs, so it won’t run on an iPhone or iPad. Open <b>tumblesky.app/install</b> on your Mac.</p></div>
+          <div><h3>I found a bug, or have an idea</h3><p>Tell us <a href={REPO} target="_blank" rel="noopener">on GitHub</a>. Everyone can read it there, so for anything about your key or payment, <a href={`mailto:${EMAIL}`}>write to us</a> instead.</p></div>
         </section>
 
         <h2>Good to know</h2>
