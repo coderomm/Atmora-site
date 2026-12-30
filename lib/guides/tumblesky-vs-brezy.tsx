@@ -4,14 +4,14 @@ import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "tumblesky-vs-brezy", group: "Compare", short: "Tumblesky vs. Brezy", title: "Tumblesky vs. Brezy: calm skies or weather to play with?", image: "og-northern-lights.jpg", date: "2026-12-26", updated: "2026-12-26",
     description: "Brezy layers 13 calm scenes, sound and live weather over your Mac desktop. Tumblesky’s weather lands on your windows. Compare price, sound and effects.",
     body: <>
-      <p><strong>Choose Brezy if you want a calm backdrop with sound that can follow the sky outside. Choose Tumblesky if you want weather that lands on your windows and that you can grab, shake and throw.</strong> Brezy is on the Mac App Store now. Tumblesky is coming soon.</p>
+      <p><strong>Choose Brezy if you want a calm backdrop with sound that can follow the sky outside. Choose Tumblesky if you want weather that lands on your windows and that you can grab, shake and throw.</strong> Brezy is on the Mac App Store. Tumblesky comes from this site.</p>
       <p className="aside">Tumblesky is ours, so we’re not neutral. Brezy’s details come from <Out to="https://www.brezy.app/">its site</Out> and <Out to="https://apps.apple.com/us/app/brezy-living-wallpaper/id6787682185">its App Store page</Out>, checked on {CHECKED}. We compared what each app says it does, not the two running together.</p>
       <h2>Brezy in brief</h2>
       <p>Brezy, from Jolpai Technologies, calls itself living wallpaper, but it works in layers. Rain, wind, clouds, stars, birds, fog, rays of sun and more can each be switched on alone, then mixed. Thirteen ready-made scenes do the mixing for you, from Golden Hour to Northern Lights. You can save up to 20 of your own.</p>
       <p>Version 1.4.0 came out on December 1, 2026. The download is free and everything is open for three days. After that, one $3.99 purchase keeps it for good.</p>
       <h2>Side by side</h2>
       <Table head={["", "Tumblesky", "Brezy"]} rows={[
-        ["Available", "Coming soon", "Now, on the Mac App Store"],
+        ["Available", "On this site", "On the Mac App Store"],
         ["Price", "$15 for one Mac, once", "$3.99, once"],
         ["Trial", "None announced", "Three days, everything included"],
         ["Needs", "macOS 14", "macOS 14"],

@@ -4,14 +4,13 @@ import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "tumblesky-vs-flurry", group: "Compare", short: "Tumblesky vs. Flurry", title: "Tumblesky vs. Flurry: two ways to have a snowball fight", image: "og-snow.jpg", date: "2026-12-26", updated: "2026-12-26",
     description: "Flurry lets you knock or tilt a MacBook to shake off its snow. Tumblesky has nine weathers for the whole year. Compare play, seasons and price.",
     body: <>
-      <p><strong>For winter alone, Flurry is a strong pick. It has a catapult, snowmen and holiday lights, and you can knock on your MacBook to shake the snow off. Tumblesky is the one to consider if you want more of the year.</strong> Flurry is out now for $6.99. Tumblesky is coming soon for $15.</p>
+      <p><strong>For winter alone, Flurry is a strong pick. It has a catapult, snowmen and holiday lights, and you can knock on your MacBook to shake the snow off. Tumblesky is the one to consider if you want more of the year.</strong> Flurry is $6.99. Tumblesky is $15.</p>
       <p className="aside">We’re the makers of Tumblesky. What we say about Flurry comes from <Out to="https://www.flurrydesk.app/">its site</Out>, as it was on {CHECKED}, during a sale that it says ends December 31. We haven’t tried the two together.</p>
       <h2>More alike than most</h2>
       <p>Many snow apps only let snow fall. These two both want you to mess about in it. In both, snow settles on windows and slides off when you move them. You can roll snowballs, stack three into a snowman, load a catapult or slingshot, and send a snowplow. Both bring Santa. Both know autumn leaves and rain, and set off fireworks at New Year.</p>
       <p>So the choice comes down to what each has that the other doesn’t.</p>
       <h2>Side by side</h2>
       <Table head={["", "Tumblesky", "Flurry"]} rows={[
-        ["Available", "Coming soon", "Now, version 1.7"],
         ["One Mac", "$15, once", "$6.99, once. Usually $10"],
         ["Five Macs", "$36, once", "$7.99, once. Usually $12"],
         ["Try it first", "No trial announced", "30 seconds of snow on your own desktop"],

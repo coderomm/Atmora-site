@@ -19,7 +19,7 @@ const guide: Guide = { slug: "christmas-mac-desktop", group: "How to", short: "D
       [<Out key="s" to="https://pingie.com/snowy/">Snowy!</Out>, "Along the top, or around every edge", "Free", "macOS 15.6"],
       [<Out key="g" to="https://github.com/chriskearney/griswold">Griswold</Out>, "Any edge of each display", "Free", "macOS 13"],
       [<Out key="f" to="https://festivitas.app/">Festivitas</Out>, "On the Dock and menu bar", "From €4", "See its site"],
-      ["Tumblesky (ours)", "Along the tops of your windows", "$15, coming soon", "macOS 14"],
+      ["Tumblesky (ours)", "Along the tops of your windows", "$15", "macOS 14"],
     ]} />
     <p>Snowy! and Griswold do snow as well. If lights are the main thing for you, <Link href="/guides/tumblesky-vs-festivitas">Festivitas does more with them than we do</Link>.</p>
     <h2>Let it snow</h2>
@@ -50,7 +50,7 @@ const guide: Guide = { slug: "christmas-mac-desktop", group: "How to", short: "D
   faq: [
     { q: "How can I decorate my Mac for Christmas for free?", a: "Set a wintry photo as your wallpaper and use family photos as the screen saver, both built into macOS. For lights and snow, Snowy! and Griswold were free on 26 December 2026." },
     { q: "Does macOS have Christmas lights?", a: "Not on the desktop. You need an app, such as Festivitas for the Dock and menu bar, or Snowy! for the edges of the screen." },
-    { q: "Can I put a Christmas tree on my Mac desktop?", a: "Yes, with an app. In Tumblesky you can add up to three, decorate each one, and drag them onto a window or the Dock. Tumblesky is coming soon." },
+    { q: "Can I put a Christmas tree on my Mac desktop?", a: "Yes, with an app. In Tumblesky you can add up to three, decorate each one, and drag them onto a window or the Dock." },
     { q: "When does Santa visit in Tumblesky?", a: "Every few hours from December 1 to January 6, with one gift a day. You can also call him from the menu, or turn on visits all year round." },
   ], related: ["snow-on-mac-desktop", "new-year-fireworks-mac", "festivitas-alternatives", "cozy-mac-desktop"] };
 export default guide;

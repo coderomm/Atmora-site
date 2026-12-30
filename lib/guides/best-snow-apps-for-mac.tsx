@@ -8,7 +8,7 @@ const guide: Guide = { slug: "best-snow-apps-for-mac", group: "Compare", short: 
     description: "More than 50 apps that put snow, rain, leaves or lights on a Mac desktop, grouped by what you want, with the price, macOS version and catch for each.",
     body: <>
       <p><strong>For free Christmas snow, get Snowy!. For cheap snow you can play in, Polar Vortex. For your own local weather, Weatherling. For lights, Festivitas.</strong> If you want something that lasts past January, look at the all-season apps below, because there are now plenty of them.</p>
-      <p className="aside">We make Tumblesky, which belongs in this field but isn’t out yet, so it isn’t in our picks or our tables. Everything else comes from each app’s own site or App Store page, linked beside it, on {CHECKED}. We haven’t installed them all or tested them side by side.</p>
+      <p className="aside">We make Tumblesky, which belongs in this field, so to be fair we’ve left it out of our picks and our tables. Everything else comes from each app’s own site or App Store page, linked beside it, on {CHECKED}. We haven’t installed them all or tested them side by side.</p>
       <h2>Quick picks</h2>
       <ul>
         <li><b>Free, for Christmas:</b> {store("Snowy!", "6755752326")}. Snow on your windows, light sets and sound, with nothing to buy.</li>
@@ -102,9 +102,9 @@ const guide: Guide = { slug: "best-snow-apps-for-mac", group: "Compare", short: 
       <h2>Often mentioned, but different</h2>
       <p>Live wallpaper apps play a scene behind your windows. They don’t know where the windows are, so nothing lands on them. {store("Desktop Weather: Live Scenes", "6834563757")}, {store("Skyline", "6832001182")} and {store("Niwa", "6832880896")} are examples with weather in them. Our guide to <Link href="/guides/moving-wallpaper-mac">moving wallpaper</Link> covers that kind.</p>
       <p>If it’s a character you want, not weather, see <Link href="/guides/desktop-pets-for-mac">desktop pets for Mac</Link>.</p>
-      <h2>Where Tumblesky will fit</h2>
-      <p>This is our own app, so treat this part as an introduction, not a recommendation. Tumblesky has nine weathers: snow, blizzard, blossom, rain, fireflies, leaves, shooting stars, <Link href="/weather/northern-lights">northern lights</Link> and <Link href="/weather/fireworks">fireworks</Link>. Snow piles up on your windows, and you can roll it, stack it and fire it from a slingshot. It will need macOS 14 and asks for no extra permissions.</p>
-      <p>It will cost $15 for one Mac, which is more than most of the apps above. It has no sound, doesn’t follow your local weather and doesn’t work with Shortcuts, and we haven’t announced a trial. If any of those matters to you, one of the others will suit you better.</p>
+      <h2>Where Tumblesky fits</h2>
+      <p>This is our own app, so treat this part as an introduction, not a recommendation. Tumblesky has nine weathers: snow, blizzard, blossom, rain, fireflies, leaves, shooting stars, <Link href="/weather/northern-lights">northern lights</Link> and <Link href="/weather/fireworks">fireworks</Link>. Snow piles up on your windows, and you can roll it, stack it and fire it from a slingshot. It needs macOS 14 and asks for no extra permissions.</p>
+      <p>It costs $15 for one Mac, which is more than most of the apps above. It has no sound, doesn’t follow your local weather and doesn’t work with Shortcuts, and we haven’t announced a trial. If any of those matters to you, one of the others will suit you better.</p>
       <p>Is something here out of date? <Link href="/#contact">Tell us</Link> and we’ll fix it.</p>
     </>,
     faq: [

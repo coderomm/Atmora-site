@@ -4,7 +4,7 @@ import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "tumblesky-vs-deskora", group: "Compare", short: "Tumblesky vs. Deskora", title: "Tumblesky vs. Deskora: helpers or a slingshot?", image: "og-rain.jpg", date: "2026-12-26", updated: "2026-12-26",
     description: "Deskora covers two Macs for $9.99 and sends little machines to clear your windows. Tumblesky costs $15 and gives you more to build. A plain comparison.",
     body: <>
-      <p><strong>Deskora is the better deal if you have two Macs or love rain. Tumblesky is for people who want to play with the snow, not only watch it get cleared.</strong> Deskora costs $9.99 for two Macs, with a 14-day refund. Tumblesky will be $15 for one, and it isn’t on sale yet.</p>
+      <p><strong>Deskora is the better deal if you have two Macs or love rain. Tumblesky is for people who want to play with the snow, not only watch it get cleared.</strong> Deskora costs $9.99 for two Macs, with a 14-day refund. Tumblesky is $15 for one.</p>
       <p className="aside">Tumblesky is made by us. Deskora’s details come from <Out to="https://deskora.dev/">its site</Out>, <Out to="https://deskora.dev/faq">its questions page</Out> and <Out to="https://deskora.dev/privacy">its privacy page</Out>, read on {CHECKED}. We haven’t put the two through the same tests.</p>
       <h2>Little machines that tidy up</h2>
       <p>Deskora’s most charming idea is its nine helpers. A snowman shovels the snow off your windows. A bulldozer pushes it into heaps. There’s an orange tractor, a pickup with a yellow plow, a robot with a leaf blower, and a hedgehog that carries leaves away. Some take snow, some take leaves and a few take both.</p>
