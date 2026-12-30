@@ -26,7 +26,7 @@ export default function Page() {
       <p>Prices are shown on the <a href="/#pricing">pricing section</a> before any tax. They can differ by country, using the billing country you give at checkout, and are charged in your currency where possible; the checkout page shows the final amount before you pay. Charges are one-time for the selected plan. Launch and other discount codes last until their stated number of uses or end date, can’t be exchanged for money, and don’t apply to earlier purchases. Payments are processed by Dodo Payments, which acts as merchant of record and handles payment, invoicing and applicable sales tax or VAT. Dodo Payments’ <a href="https://dodopayments.com/buyer-terms">buyer terms</a> also apply to your purchase.</p>
 
       <h2>4. Delivery</h2>
-      <p>Your license key is sent by email to the address used at checkout, normally within a few minutes. The app can be downloaded from this website.</p>
+      <p>Your license key is sent by email to the address used at checkout, normally within a few minutes. The download link comes with it.</p>
 
       <h2>5. Updates</h2>
       <p>Updates within the major version you bought (for example all 1.x versions) are included. A future major version may be sold separately.</p>

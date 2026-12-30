@@ -6,5 +6,14 @@
     <description>Tumblesky updates</description>
     <language>en</language>
     <!-- releases -->
+    <item>
+      <title>Tumblesky 1.0.0</title>
+      <pubDate>Wed, 30 Dec 2026 19:32:24 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The first release of Tumblesky.</p>]]></description>
+      <enclosure url="https://tumblesky.app/downloads/Tumblesky-1.0.0.zip" type="application/octet-stream" sparkle:edSignature="Ya3w8ek3em2kxy0MQgcrvIKHGEzixQsoyr4DdJUJ28RjnrQezxe/RUwA+HGlGSYqFJsHeG6yRXw+LoT1G3ymDQ==" length="61039680" />
+    </item>
   </channel>
 </rss>

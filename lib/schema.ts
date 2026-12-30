@@ -13,7 +13,7 @@ export const homeSchema = () => {
     { "@type": "WebSite", "@id": `${SITE}/#site`, name: NAME, url: SITE, inLanguage: "en", publisher: { "@id": org } },
     { "@type": "SoftwareApplication", "@id": app, name: NAME, url: SITE, description: SUMMARY, image: `${SITE}/opengraph-image.png`, screenshot: WEATHERS.map(w => `${SITE}/media/og-${w.slug}.jpg`),
       applicationCategory: "DesktopEnhancementApplication", operatingSystem: "macOS 14 or later", publisher: { "@id": org }, featureList: WEATHERS.map(w => w.name),
-      ...(latest && { softwareVersion: latest.version, downloadUrl: `${SITE}/download` }),
+      ...(latest && { softwareVersion: latest.version }),
       offers: PLANS.map(p => ({ "@type": "Offer", name: p.sub, price: p.price, priceCurrency: "USD", url: `${SITE}/#pricing`, ...(latest && { availability: "https://schema.org/InStock" }) })) },
     { "@type": "FAQPage", "@id": `${SITE}/#faq`, mainEntity: FAQ.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   ] };

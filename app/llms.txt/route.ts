@@ -13,7 +13,7 @@ export function GET() {
 
 - Runs on: macOS 14 Sonoma or later, Apple silicon and Intel
 - Price: one-time purchase, no subscription. ${PLANS.map(p => `${p.name} $${p.price}`).join(", ")} (USD). ${latest ? "Early buyers get a third off while places last" : "The first 100 people on the waitlist get a third off"}. Lower prices in many countries, including India
-- Status: ${latest ? `version ${latest.version}, download at ${SITE}/download` : "coming soon. It is not on sale or available to download yet; both will be on the website at launch"}
+- Status: ${latest ? `version ${latest.version}, on sale at ${SITE}/#pricing. The download comes with the license key after buying` : "coming soon. It is not on sale or available to download yet; both will be on the website at launch"}
 
 ## Weather
 

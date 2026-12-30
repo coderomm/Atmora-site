@@ -67,7 +67,7 @@ export function Year() {
   };
   const y = YEAR[now];
   return (
-    <section className="year" id="year" ref={root} data-weather="0" data-now={y.id}>
+    <section className="year" id="year" data-land="top" ref={root} data-weather="0" data-now={y.id}>
       <div className="pin">
         <div className="words" aria-live="off">
           <AnimatePresence mode="popLayout" initial={false}>
