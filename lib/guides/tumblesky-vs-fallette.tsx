@@ -4,14 +4,13 @@ import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "tumblesky-vs-fallette", group: "Compare", short: "Tumblesky vs. Fallette", title: "Tumblesky vs. Fallette: a desktop to dress or to play in?", image: "og-autumn-leaves.jpg", date: "2026-12-26", updated: "2026-12-26",
     description: "Fallette gives your Mac six seasonal scenes with pets, tiny houses and decorations. Tumblesky has nine weathers and snow toys. See which suits you.",
     body: <>
-      <p><strong>Choose Fallette if you want to decorate: little houses, pets in hats and lanterns you can hang anywhere. Choose Tumblesky if you mostly want the weather itself, with more kinds of it and more to do in the snow.</strong> Fallette costs less, and you can get it today. Tumblesky is coming soon.</p>
+      <p><strong>Choose Fallette if you want to decorate: little houses, pets in hats and lanterns you can hang anywhere. Choose Tumblesky if you mostly want the weather itself, with more kinds of it and more to do in the snow.</strong> Fallette costs less.</p>
       <p className="aside">We make Tumblesky. Everything here about Fallette comes from <Out to="https://fallette.app/">its own site</Out>, read on {CHECKED}. We haven’t run the two side by side.</p>
       <h2>What Fallette is</h2>
       <p>Fallette is a menu bar app by a maker who goes by mingrammer. It has six themes: Cherry Blossom Spring, Green Forest, Rainy Day, Autumn Walk, Cozy Winter and Meteor Shower. Each one is more than an effect. It arrives with its own scenery, two pets that roam through it, a set of decorations and 4K wallpapers drawn to match.</p>
       <p>Its most unusual idea is paper craft. Every theme comes in a second style that looks like a collage of torn paper, from the houses to the leaves on the ground. You can switch between the two whenever you like. Tumblesky has one look, and nothing like this.</p>
       <h2>Side by side</h2>
       <Table head={["", "Tumblesky", "Fallette"]} rows={[
-        ["Available", "Coming soon", "Now"],
         ["Price", "$15 for one Mac, once", "$5.99 for one Mac, or $8.99 for the Macs you own. Usually $7.99 and $11.99"],
         ["Try it first", "No trial announced", "Free download with a preview of every theme"],
         ["Needs", "macOS 14", "macOS 14"],

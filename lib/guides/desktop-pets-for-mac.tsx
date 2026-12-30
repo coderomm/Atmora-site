@@ -48,7 +48,7 @@ const guide: Guide = { slug: "desktop-pets-for-mac", group: "Compare", short: "D
         <li><b>{store("Windowfall", "6831178637")}</b> ($3.90) has a pixel cat or dog that carries an umbrella when it rains where you live.</li>
         <li><b>{store("Luma", "6841055028")}</b> has a bunny that types when you do. It’s $3.99 after three days, and the weather is free.</li>
         <li><b>{store("Weatherling", "6813641198")}</b> ($1.99) has small creatures called Lings to find and collect.</li>
-        <li><b>Tumblesky</b>, which is ours and not out yet, isn’t a pet app. It has a fox that wanders past in the snow and <Link href="/weather/fireflies">fireflies</Link> that gather round a resting pointer. You can’t feed, name or dress anything.</li>
+        <li><b>Tumblesky</b>, which is ours, isn’t a pet app. It has a fox that wanders past in the snow and <Link href="/weather/fireflies">fireflies</Link> that gather round a resting pointer. You can’t feed, name or dress anything.</li>
       </ul>
       <Shot src="year-fireflies.webp" w={1440} h={786} alt="A mossy cottage by a pond at dusk with fireflies, behind two windows on a Mac desktop">Fireflies in Tumblesky, on a staged desktop. The nearest thing we have to a pet, and there’s no feeding them.</Shot>
       <h2>Before you adopt</h2>
