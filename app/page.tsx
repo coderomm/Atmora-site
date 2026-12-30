@@ -10,12 +10,12 @@ import { Schema } from "@/components/Schema";
 import { Waitlist } from "@/components/Waitlist";
 import { Year } from "@/components/Year";
 import { homeSchema } from "@/lib/schema";
-import { EMAIL, release } from "@/lib/site";
+import { ON_SALE } from "@/lib/plans";
+import { EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
-  const latest = release();
   return (
     <>
       <Schema data={homeSchema()} />
@@ -25,7 +25,7 @@ export default function Home() {
           <img src="/brand/logo.svg" alt="" width={300} height={300} />
           <h2>Let some weather in.</h2>
           <p>For macOS 14 Sonoma or later. It lives in your menu bar.</p>
-          {latest ? <a className="btn light" href="/download"><Apple />Download for Mac</a> : <Waitlist from="end" />}
+          {ON_SALE ? <a className="btn light" href="#pricing"><Apple />Buy Tumblesky</a> : <Waitlist from="end" />}
           <p className="soon" id="contact">Questions or feedback? Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. We usually reply within one business day.</p>
         </section>
       </main>

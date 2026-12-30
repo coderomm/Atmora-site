@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { track } from "@/lib/track";
+import { Apple } from "./Icons";
 import { ToMac } from "./ToMac";
 /** Where Dodo Payments sends people after they pay. The key arrives in the address, is shown here, and is taken out of the address at once. */
 export function Thanks() {
@@ -21,14 +22,15 @@ export function Thanks() {
       <h1>Thank you. Here comes the weather.</h1>
       {key ? <div className="key">{key.split(",").map(k => <code key={k}>{k}</code>)}<button type="button" className="btn small" onClick={async () => { try { await navigator.clipboard.writeText(key); setCopied(true); } catch {} }}>{copied ? "Copied" : "Copy the key"}</button></div>
         : <p>Your license key is in your email. If you don’t see it in a few minutes, look in your spam folder.</p>}
+      <p className="get"><a className="btn" href="/download" onClick={() => track("download_clicked", { from: "thanks" })}><Apple />Download Tumblesky</a></p>
       <ol>
-        <li><a href="/download" onClick={() => track("download_clicked", { from: "thanks" })}>Download Tumblesky</a> on your Mac.</li>
-        <li>Move it to Applications and open it.</li>
-        <li>Click the leaf at the top of your screen, choose <b>Unlock Tumblesky…</b>, then paste your key.</li>
+        <li>Open the download, then drag Tumblesky onto Applications.</li>
+        <li>Open Tumblesky from Applications. A short welcome shows you around.</li>
+        <li>Paste your key when it asks.</li>
       </ol>
       <p><Link href="/install">See each step with pictures</Link></p>
       <ToMac />
-      <p>The key is in your email too, so keep that message. Need a hand? Use the contact link at the bottom of this page.</p>
+      <p>The key and the download link are in your email too, so keep that message. Need a hand? Use the contact link at the bottom of this page.</p>
     </>
   );
 }
