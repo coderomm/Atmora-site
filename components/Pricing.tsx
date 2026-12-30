@@ -15,10 +15,10 @@ export function Pricing() {
   return (
     <section className="pricing" id="pricing" data-weather=".8">
       <h2>Pay once. Keep the weather.</h2>
-      <p className="lead">No subscription. Every plan has every feature.</p>
+      <p className="lead" data-land="lead">No subscription. Every plan has every feature.</p>
       <div className="card-wrap">
         <Leaf className="on-card" />
-        <div className="card" data-ledge="26" data-r="34">
+        <div className="card" data-land="whole" data-crown="76" data-ledge="26" data-r="34">
           <div className="seats" role="group" aria-label="How many Macs">
             {PLANS.map((q, k) => <button key={q.id} type="button" aria-pressed={k === i} onClick={() => { set(k); track("plan_picked", { plan: q.name }); }}>{k === i && <motion.i layoutId="seat" transition={{ type: "spring", stiffness: 420, damping: 32 }} />}<span>{q.name}</span></button>)}
           </div>
