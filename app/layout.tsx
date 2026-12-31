@@ -10,7 +10,7 @@ import { NAME, SITE, SUMMARY } from "@/lib/site";
 import "./globals.css";
 
 const nunito = localFont({ src: "./fonts/Nunito.ttf", weight: "200 1000", variable: "--font", display: "swap" });
-const title = "Tumblesky: snow, rain and fireworks for your Mac desktop";
+const title = "Tumblesky: a year of weather for your Mac desktop";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE), applicationName: NAME, category: "technology",
   title: { default: title, template: `%s | ${NAME}` }, description: SUMMARY,
