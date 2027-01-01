@@ -1,16 +1,16 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "weatherling-alternatives", group: "Alternatives", short: "Weatherling alternatives", title: "Weatherling alternatives: rain, sound and more seasons", image: "og-rain.jpg", date: "2026-12-26", updated: "2026-12-26",
+const guide: Guide = { slug: "weatherling-alternatives", group: "Alternatives", short: "Weatherling alternatives", title: "Weatherling alternatives: rain, sound and more seasons", image: "og-rain.jpg", date: "2026-12-26", updated: "2027-01-01",
     description: "Weatherling is hard to beat at $1.99. These are the apps that do one thing more: a free version, deeper rain, longer lists of seasons, or more to play with.",
     body: <>
-      <p><strong>For free weather that lands on your windows, try Weather Desktop. For the most control over rain, try Rainaissance. For blossom and fireflies, try Wonderfall now, or Tumblesky when it’s out.</strong> At $1.99, price is an unlikely reason to leave Weatherling, so this list is about what it doesn’t do.</p>
+      <p><strong>For free weather that lands on your windows, try Weather Desktop. For the most control over rain, try Rainaissance. For blossom and fireflies, try Wonderfall or Tumblesky.</strong> At $1.99, price is an unlikely reason to leave Weatherling, so this list is about what it doesn’t do.</p>
       <p className="aside">Tumblesky is our app, so we have a side in this. We took the details below from official sites and US App Store listings on {CHECKED}. We haven’t measured or tested the apps against one another.</p>
       <h2>What Weatherling covers, and what it doesn’t</h2>
       <p><Out to="https://www.weatherling.app/">Weatherling</Out> does rain, snow, fog, leaves, sunlight, wind, thunder and growing grass, with lights around your windows. It has sound and follows your local weather. It costs $1.99 once and asks for no screen permissions.</p>
       <p>Its site doesn’t list cherry blossom, fireflies, shooting stars, northern lights or fireworks. It has no snowmen or snowballs. And there’s no free version for the Mac, though a Windows 11 beta is free for now.</p>
       <h2>What to try, by what’s missing</h2>
-      <Table head={["Missing for you", "Try", "Price", "macOS"]} rows={[["A free version", "Weather Desktop", "Free", "12"], ["Free rain sounds", "Cozy Little Weather", "Rain free, Plus by subscription", "14"], ["Finer control of rain", "Rainaissance", "$6.99, 5 Macs", "14"], ["Free snow and rain, with Siri", "SnowWall", "Free, Pro $14.99", "26"], ["Blossom, fireflies, your own pictures", "Wonderfall", "$3.99", "14.6"], ["Full scenes with wallpaper and sound", "Brezy", "$3.99 after a three-day trial", "14"], ["Things to build and set off", "Tumblesky", "$15", "14"]]} />
+      <Table head={["Missing for you", "Try", "Price", "macOS"]} rows={[["A free version", "Weather Desktop", "Free", "12"], ["Free rain sounds", "Cozy Little Weather", "Rain free, Plus by subscription", "14"], ["Finer control of rain", "Rainaissance", "$6.99, 5 Macs", "14"], ["Free snow and rain, with Siri", "SnowWall", "Free, Pro $14.99", "26"], ["Blossom, fireflies, your own pictures", "Wonderfall", "$3.99", "14.6"], ["Full scenes with wallpaper and sound", "Brezy", "$3.99 after a three-day trial", "14"], ["Things to build and set off", "Tumblesky", "$6", "14"]]} />
       <h2>Weather Desktop: the free lookalike</h2>
       <p><Out to="https://apps.apple.com/us/app/id6830081083">Weather Desktop</Out> has rain, snow, fog, sunlight and leaves, and all of them meet your windows. Rain gathers into rivulets and runs down. Leaves collect, scatter when you drag, and drift back. The listing also mentions rain and snow sounds.</p>
       <p>That’s much of Weatherling’s idea at no cost, on macOS 12 or later. We saw nothing about local weather, so you’d set it by hand.</p>
@@ -29,7 +29,7 @@ const guide: Guide = { slug: "weatherling-alternatives", group: "Alternatives", 
       <h2>Tumblesky: for the parts you can touch</h2>
       <p>Weatherling already lets you push snow around and flick its lights. Tumblesky goes further that way: shake a window, stack a snowman, load a slingshot, launch <Link href="/weather/fireworks">fireworks</Link>. It also has <Link href="/weather/cherry-blossom">blossom</Link>, <Link href="/weather/fireflies">fireflies</Link>, <Link href="/weather/shooting-stars">shooting stars</Link> and <Link href="/weather/northern-lights">northern lights</Link>.</p>
       <Shot src="year-spring.webp" w={1440} h={786} alt="Cherry blossom petals over a village by a stream on a Mac desktop, drawn by Tumblesky">Sakura in Tumblesky.</Shot>
-      <p>You’d give up sound, local weather and that trickling rain, and pay $15 instead of $1.99. For most rain lovers that’s a bad trade. For people who want a toy, it may not be. More in <Link href="/guides/tumblesky-vs-weatherling">Tumblesky vs. Weatherling</Link>.</p>
+      <p>You’d give up sound, local weather and that trickling rain, and pay $6 instead of $1.99. For most rain lovers that’s a bad trade. For people who want a toy, it may not be. More in <Link href="/guides/tumblesky-vs-weatherling">Tumblesky vs. Weatherling</Link>.</p>
       <h2>Or keep it and add something</h2>
       <p>Weatherling costs so little that replacing it isn’t the only option. Keep it for rainy workdays and open another app when you want petals. Run one at a time, because each draws its own layer over your windows.</p>
     </>,

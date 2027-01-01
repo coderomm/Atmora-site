@@ -1,16 +1,16 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "tumblesky-vs-luma", group: "Compare", short: "Tumblesky vs. Luma", title: "Tumblesky vs. Luma: Desktop Snow & Effects", image: "og-northern-lights.jpg", date: "2026-12-26", updated: "2026-12-26",
-    description: "Luma gives you eight desktop effects free, plus a bunny that types along with you for $3.99. Tumblesky costs $15. Which effects you’d miss with either one.",
+const guide: Guide = { slug: "tumblesky-vs-luma", group: "Compare", short: "Tumblesky vs. Luma", title: "Tumblesky vs. Luma: Desktop Snow & Effects", image: "og-northern-lights.jpg", date: "2026-12-26", updated: "2027-01-01",
+    description: "Luma gives you eight desktop effects free, plus a bunny that types along with you for $3.99. Tumblesky costs $6. Which effects you’d miss with either one.",
     body: <>
-      <p><strong>Start with Luma if you want something gentle and free.</strong> All eight of its effects cost nothing, and paying $3.99 adds a bunny and some small games. Tumblesky costs $15. It’s worth paying for only if you want northern lights, fireworks, a blizzard or more to do with the snow.</p>
+      <p><strong>Start with Luma if you want something gentle and free.</strong> All eight of its effects cost nothing, and paying $3.99 adds a bunny and some small games. Tumblesky costs $6. It’s worth paying for only if you want northern lights, fireworks, a blizzard or more to do with the snow.</p>
       <p className="aside">We’re the people behind Tumblesky. Everything about Luma is from <Out to="https://apps.apple.com/us/app/id6841055028">its App Store page</Out> on {CHECKED}, and we haven’t compared the two on one Mac. This is Luma: Desktop Snow & Effects by Pavlo Cherniienko, not the events site with the same name.</p>
       <h2>Which effects are in which app</h2>
       <Table head={["Effect", "Tumblesky", "Luma"]} rows={[["Snow, rain, blossom, leaves", "Yes", "Yes, free"], ["Fireflies and shooting stars", "Yes", "Yes, free"], ["Fog", "Only as part of the blizzard", "Yes, free"], ["Dandelion seeds", "No", "Yes, free"], ["Blizzard", "Yes", "Not listed"], ["Northern lights", "Yes", "Not listed"], ["Fireworks", "Yes", "Not listed"]]} />
       <p>So six effects are in both apps. If those are the ones you’d use, Luma gives them to you for nothing.</p>
       <h2>Price and what it needs</h2>
-      <p>Both need macOS 14 or later. Luma’s version 1.16.44 came out on 22 December 2026. Its bunny and activities are free for three days. The trial then ends without a charge, and one $3.99 payment unlocks them for good. Tumblesky is $15 for one Mac, paid once, and we haven’t announced a trial.</p>
+      <p>Both need macOS 14 or later. Luma’s version 1.16.44 came out on 22 December 2026. Its bunny and activities are free for three days. The trial then ends without a charge, and one $3.99 payment unlocks them for good. Tumblesky is $6 for one Mac, paid once, and there’s no trial.</p>
       <h2>The bunny, and other small things to do</h2>
       <p>Luma’s bunny sits on your desktop and taps at a typewriter while you type. Leave it alone and it might read or fall asleep. You can also steer a butterfly through the blossom, launch a paper boat in a puddle, or hold the pointer still until the fireflies form a heart.</p>
       <p>If you know Tumblesky’s <Link href="/weather/fireflies">fireflies</Link>, that last one will sound familiar. Ours gather around a still pointer too, then begin to flash together.</p>

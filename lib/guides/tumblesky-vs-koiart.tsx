@@ -1,7 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "tumblesky-vs-koiart", group: "Compare", short: "Tumblesky vs. KoiArt", title: "Tumblesky vs. KoiArt: two very similar Mac apps", image: "og-shooting-stars.jpg", date: "2026-12-26", updated: "2026-12-26",
+const guide: Guide = { slug: "tumblesky-vs-koiart", group: "Compare", short: "Tumblesky vs. KoiArt", title: "Tumblesky vs. KoiArt: two very similar Mac apps", image: "og-shooting-stars.jpg", date: "2026-12-26", updated: "2027-01-01",
     description: "KoiArt and Tumblesky share six kinds of weather, snowmen and a slingshot. Here’s what really differs: friends, price, Windows, northern lights and fireworks.",
     body: <>
       <p><strong>Choose KoiArt if you want to play with friends, use a PC as well, or pay less. Choose Tumblesky if you want blizzards, northern lights and fireworks too.</strong></p>
@@ -10,7 +10,7 @@ const guide: Guide = { slug: "tumblesky-vs-koiart", group: "Compare", short: "Tu
       <p>A lot. Both live in the menu bar and draw weather over your desktop while clicks go to your apps. Both have snow, rain, leaves, cherry blossom, fireflies and shooting stars. In both, snow settles on windows, meteors burst when they hit one, and fireflies come to a still pointer.</p>
       <p>Both let you roll snowmen, fire a slingshot, decorate trees and wait for Santa. So the choice comes down to the edges.</p>
       <h2>Where they differ</h2>
-      <Table head={["", "Tumblesky", "KoiArt"]} rows={[["Weathers", "Nine", "Six"], ["Only in this one of the two", "Blizzard, northern lights, fireworks, a wandering fox", "Gifts and notes to friends, an online snow battle, a Christmas screen saver"], ["Local weather", "No", "Yes, with Match my weather"], ["Snow on the Dock", "No permission needed", "Needs Accessibility"], ["Windows PC", "No", "Windows 10 and 11"], ["macOS", "14 or later", "14 or later"], ["1 computer", "$15, once", "$9, once"], ["5 computers", "$36, once", "$15, once"]]} />
+      <Table head={["", "Tumblesky", "KoiArt"]} rows={[["Weathers", "Nine", "Six"], ["Only in this one of the two", "Blizzard, northern lights, fireworks, a wandering fox", "Gifts and notes to friends, an online snow battle, a Christmas screen saver"], ["Local weather", "No", "Yes, with Match my weather"], ["Snow on the Dock", "No permission needed", "Needs Accessibility"], ["Windows PC", "No", "Windows 10 and 11"], ["macOS", "14 or later", "14 or later"], ["1 computer", "$6, once", "$9, once"], ["5 computers", "$15, once", "$15, once"]]} />
       <h2>Friends are KoiArt’s big idea</h2>
       <p>Build a snowman in KoiArt and a small train can carry it to a friend’s desktop. You can send a note the same way, or throw snowballs onto their screen. There’s also a snow battle called Age of Christmas, played against a friend, a stranger or the computer.</p>
       <p>Tumblesky has nothing like that. It’s a quiet toy for one person. If you want something to share with a group of friends, this settles it.</p>
@@ -20,15 +20,15 @@ const guide: Guide = { slug: "tumblesky-vs-koiart", group: "Compare", short: "Tu
       <h2>Following the sky outside</h2>
       <p>With Match my weather on, KoiArt looks up your local weather every hour. It says it uses an area about 25 km wide rather than your exact spot. Tumblesky can’t do this. You pick the weather yourself.</p>
       <h2>Price, tours and refunds</h2>
-      <p>KoiArt costs $9 for one computer or $15 for five, and Macs and PCs can share a key. Tumblesky is $15 for one Mac. For a household, that’s a wide gap in KoiArt’s favor.</p>
-      <p>KoiArt also shows a short tour of its effects on your own screen before you pay. We haven’t announced a trial.</p>
+      <p>KoiArt costs $9 for one computer or $15 for five, and Macs and PCs can share a key. Tumblesky is $6 for one Mac, $9 for three or $15 for five. For a home with a PC in it, KoiArt is the one that covers everything.</p>
+      <p>KoiArt also shows a short tour of its effects on your own screen before you pay. Tumblesky has no trial.</p>
       <p>Neither app gives refunds for a change of mind. KoiArt refunds you if it doesn’t work on your Mac, you say so within three days and they can’t fix it. Ours covers faults on our side, such as a key that never arrives. See <Link href="/terms#refunds">our refund policy</Link>.</p>
       <h2>Privacy</h2>
       <p>The two work alike here: each knows where your windows are, not what’s in them. KoiArt says it also records which effects are used, and crash reports, without tying them to your name or email. Tumblesky has no analytics. KoiArt’s Accessibility request is optional, and only matters for snow on the Dock and widgets.</p>
       <h2>Moving from one to the other</h2>
       <p>Don’t run both at once, since each would drop its own snow on the same windows. In KoiArt, open Settings and remove the key from that Mac first, so you can use it elsewhere. Then quit it from the menu bar.</p>
       <h2>Our verdict</h2>
-      <p>If you’re choosing today, KoiArt is the sensible pick. It does most of what we do, it costs less, and it’s real software you can install now. Wait for Tumblesky if the northern lights, fireworks and blizzard are what you’re after, or if you’d rather have a desktop with no social side.</p>
+      <p>If you want local weather, something to do with friends, or one key for a Mac and a PC, KoiArt is the sensible pick. It does most of what we do. Choose Tumblesky if the northern lights, fireworks and blizzard are what you’re after, or if you’d rather have a desktop with no social side.</p>
     </>,
     faq: [
       { q: "Is KoiArt free?", a: "No. It costs $9 once for one computer or $15 for five. When you first open it, a short tour shows its effects before you pay." },

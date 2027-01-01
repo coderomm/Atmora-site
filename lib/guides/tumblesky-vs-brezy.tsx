@@ -1,7 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "tumblesky-vs-brezy", group: "Compare", short: "Tumblesky vs. Brezy", title: "Tumblesky vs. Brezy: calm skies or weather to play with?", image: "og-northern-lights.jpg", date: "2026-12-26", updated: "2026-12-26",
+const guide: Guide = { slug: "tumblesky-vs-brezy", group: "Compare", short: "Tumblesky vs. Brezy", title: "Tumblesky vs. Brezy: calm skies or weather to play with?", image: "og-northern-lights.jpg", date: "2026-12-26", updated: "2027-01-01",
     description: "Brezy layers 13 calm scenes, sound and live weather over your Mac desktop. Tumblesky’s weather lands on your windows. Compare price, sound and effects.",
     body: <>
       <p><strong>Choose Brezy if you want a calm backdrop with sound that can follow the sky outside. Choose Tumblesky if you want weather that lands on your windows and that you can grab, shake and throw.</strong> Brezy is on the Mac App Store. Tumblesky comes from this site.</p>
@@ -12,7 +12,7 @@ const guide: Guide = { slug: "tumblesky-vs-brezy", group: "Compare", short: "Tum
       <h2>Side by side</h2>
       <Table head={["", "Tumblesky", "Brezy"]} rows={[
         ["Available", "On this site", "On the Mac App Store"],
-        ["Price", "$15 for one Mac, once", "$3.99, once"],
+        ["Price", "$6 for one Mac, once", "$3.99, once"],
         ["Trial", "None announced", "Three days, everything included"],
         ["Needs", "macOS 14", "macOS 14"],
         ["Sound", "None", "Rain, wind, thunder, birdsong, crickets, leaves and surf"],

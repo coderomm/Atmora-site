@@ -1,17 +1,17 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "tumblesky-vs-fallette", group: "Compare", short: "Tumblesky vs. Fallette", title: "Tumblesky vs. Fallette: a desktop to dress or to play in?", image: "og-autumn-leaves.jpg", date: "2026-12-26", updated: "2026-12-26",
+const guide: Guide = { slug: "tumblesky-vs-fallette", group: "Compare", short: "Tumblesky vs. Fallette", title: "Tumblesky vs. Fallette: a desktop to dress or to play in?", image: "og-autumn-leaves.jpg", date: "2026-12-26", updated: "2027-01-01",
     description: "Fallette gives your Mac six seasonal scenes with pets, tiny houses and decorations. Tumblesky has nine weathers and snow toys. See which suits you.",
     body: <>
-      <p><strong>Choose Fallette if you want to decorate: little houses, pets in hats and lanterns you can hang anywhere. Choose Tumblesky if you mostly want the weather itself, with more kinds of it and more to do in the snow.</strong> Fallette costs less.</p>
+      <p><strong>Choose Fallette if you want to decorate: little houses, pets in hats and lanterns you can hang anywhere. Choose Tumblesky if you mostly want the weather itself, with more kinds of it and more to do in the snow.</strong> For one Mac, the prices are almost the same.</p>
       <p className="aside">We make Tumblesky. Everything here about Fallette comes from <Out to="https://fallette.app/">its own site</Out>, read on {CHECKED}. We haven’t run the two side by side.</p>
       <h2>What Fallette is</h2>
       <p>Fallette is a menu bar app by a maker who goes by mingrammer. It has six themes: Cherry Blossom Spring, Green Forest, Rainy Day, Autumn Walk, Cozy Winter and Meteor Shower. Each one is more than an effect. It arrives with its own scenery, two pets that roam through it, a set of decorations and 4K wallpapers drawn to match.</p>
       <p>Its most unusual idea is paper craft. Every theme comes in a second style that looks like a collage of torn paper, from the houses to the leaves on the ground. You can switch between the two whenever you like. Tumblesky has one look, and nothing like this.</p>
       <h2>Side by side</h2>
       <Table head={["", "Tumblesky", "Fallette"]} rows={[
-        ["Price", "$15 for one Mac, once", "$5.99 for one Mac, or $8.99 for the Macs you own. Usually $7.99 and $11.99"],
+        ["Price", "$6 for one Mac, once", "$5.99 for one Mac, or $8.99 for the Macs you own. Usually $7.99 and $11.99"],
         ["Try it first", "No trial announced", "Free download with a preview of every theme"],
         ["Needs", "macOS 14", "macOS 14"],
         ["Themes", "Snow, blizzard, blossom, rain, fireflies, leaves, shooting stars, northern lights, fireworks", "Blossom, forest, rain, autumn, winter, meteor shower"],
@@ -28,7 +28,7 @@ const guide: Guide = { slug: "tumblesky-vs-fallette", group: "Compare", short: "
       <ul>
         <li><b>You want company.</b> Pets with wardrobes are the heart of it. Tumblesky’s fox comes and goes when it pleases, and you can’t dress it.</li>
         <li><b>You’d like to look before you pay.</b> All six themes run in the preview window. The license is what moves them onto your real desktop.</li>
-        <li><b>You have several Macs.</b> Its bigger license costs $8.99 at the moment. Three Macs with Tumblesky cost $24.</li>
+        <li><b>You have a lot of Macs.</b> Its bigger license costs $8.99 at the moment and covers the Macs you own. Tumblesky is $9 for three Macs and $15 for five.</li>
         <li><b>You keep widgets on your desktop.</b> Snow and leaves settle on them in Fallette. In Tumblesky they don’t.</li>
         <li><b>You want art with a style of its own.</b> Paper craft may be reason enough.</li>
       </ul>
@@ -42,7 +42,7 @@ const guide: Guide = { slug: "tumblesky-vs-fallette", group: "Compare", short: "
       <h2>Privacy and getting out of the way</h2>
       <p>The two are alike here. Fallette says it reads the position and size of your windows, never their contents or titles, and lets clicks pass through. It checks its license online now and then, and says being offline never locks it. Tumblesky also needs only window positions, and asks for no extra permissions. Both can stay off a full-screen app.</p>
       <h2>Our verdict</h2>
-      <p>For pets and decorating, get Fallette. It’s cheaper, it’s here, and the preview will tell you in five minutes whether you love it. Wait for Tumblesky if northern lights, fireworks or a good snowball matter more to you than a fox in a scarf.</p>
+      <p>For pets and decorating, get Fallette. The preview will tell you in five minutes whether you love it. Choose Tumblesky if northern lights, fireworks or a good snowball matter more to you than a fox in a scarf.</p>
     </>,
     faq: [
       { q: "Is Fallette free?", a: "The download and preview are free. Showing it on your desktop needs a license: $5.99 for one Mac on December 26, 2026, down from $7.99." },

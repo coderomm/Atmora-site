@@ -1,15 +1,15 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "tumblesky-vs-dreamymac", group: "Compare", short: "Tumblesky vs. DreamyMac", title: "Tumblesky vs. DreamyMac: weather or whole worlds?", image: "og-autumn-leaves.jpg", date: "2026-12-26", updated: "2026-12-26",
+const guide: Guide = { slug: "tumblesky-vs-dreamymac", group: "Compare", short: "Tumblesky vs. DreamyMac", title: "Tumblesky vs. DreamyMac: weather or whole worlds?", image: "og-autumn-leaves.jpg", date: "2026-12-26", updated: "2027-01-01",
     description: "DreamyMac sells 16 themed worlds, from sea life to pirates. Tumblesky has nine kinds of weather for one price. Costs, sound, refunds and which one suits you.",
     body: <>
-      <p><strong>DreamyMac turns your desktop into a place: a reef, a jungle, a neon city. Tumblesky keeps your desktop and changes the weather over it.</strong> If you’d smile at a tiny dinosaur on your browser window, DreamyMac is the one. If you want snow, rain and night skies in one app, look at Tumblesky when it’s out.</p>
+      <p><strong>DreamyMac turns your desktop into a place: a reef, a jungle, a neon city. Tumblesky keeps your desktop and changes the weather over it.</strong> If you’d smile at a tiny dinosaur on your browser window, DreamyMac is the one. If you want snow, rain and night skies in one app, look at Tumblesky.</p>
       <p className="aside">Written by the maker of Tumblesky. We took DreamyMac’s prices and features from <Out to="https://dreamymac.com/">its site</Out> and <Out to="https://dreamymac.com/help/">its help page</Out> on {CHECKED}. We haven’t used both on the same Mac.</p>
       <h2>Sixteen themes, sold singly or together</h2>
       <p>Winter, Sakura Japan and Autumn overlap with Tumblesky. Most of the others don’t: Sea Life, Halloween, Summer Beach, Jurassic, Ancient Egypt, Pirates, Vikings, Wild West, Steampunk, Cyberpunk and more. Each has its own scenes, visitors and sounds, and the sky can follow the weather in your city.</p>
       <h2>What you’d pay</h2>
-      <Table head={["What you want", "DreamyMac", "Tumblesky"]} rows={[["Just snow", "$7.99", "$15"], ["Snow, blossom and leaves", "$17.97 one by one, or $19.99 for everything", "$15"], ["All of it", "$19.99 for 16 themes and any new ones", "$15 for nine weathers"], ["A second Mac", "One license is for one Mac at a time", "$24 for 3 Macs"], ["Money back", "Full refund within 14 days", "Sales are final, except for faults"]]} />
+      <Table head={["What you want", "DreamyMac", "Tumblesky"]} rows={[["Just snow", "$7.99", "$6"], ["Snow, blossom and leaves", "$17.97 one by one, or $19.99 for everything", "$6"], ["All of it", "$19.99 for 16 themes and any new ones", "$6 for nine weathers"], ["A second Mac", "One license is for one Mac at a time", "$9 for 3 Macs"], ["Money back", "Full refund within 14 days", "Sales are final, except for faults"]]} />
       <p>All of these are one-time prices. DreamyMac’s first theme is $7.99 and each extra one is $4.99. For three or more themes, the full set is the sensible buy.</p>
       <h2>Other differences</h2>
       <Table head={["", "Tumblesky", "DreamyMac"]} rows={[["Sound", "No", "Yes"], ["Weather from your city", "No", "Yes"], ["macOS", "14 or later", "12 or later"], ["Windows PC", "No", "Winter theme only"], ["Extra permissions", "None", "None"], ["Snowmen", "Roll them, or let them appear", "Roll them with Option and the pointer"], ["Northern lights and fireworks", "Yes, as weathers", "Not listed as themes"]]} />

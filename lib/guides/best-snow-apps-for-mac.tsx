@@ -4,7 +4,7 @@ import { CHECKED, Out, Table, type Guide } from "@/lib/guide-kit";
 const app = (name: string, to: string) => <Out key={name} to={to}>{name}</Out>;
 const store = (name: string, id: string) => app(name, `https://apps.apple.com/us/app/id${id}`);
 const head = ["App", "Price and macOS", "Good for", "The catch"];
-const guide: Guide = { slug: "best-snow-apps-for-mac", group: "Compare", short: "Best snow and weather apps", title: "Best snow and weather apps for the Mac desktop", image: "og-blizzard.jpg", date: "2026-12-25", updated: "2026-12-26",
+const guide: Guide = { slug: "best-snow-apps-for-mac", group: "Compare", short: "Best snow and weather apps", title: "Best snow and weather apps for the Mac desktop", image: "og-blizzard.jpg", date: "2026-12-25", updated: "2027-01-01",
     description: "More than 50 apps that put snow, rain, leaves or lights on a Mac desktop, grouped by what you want, with the price, macOS version and catch for each.",
     body: <>
       <p><strong>For free Christmas snow, get Snowy!. For cheap snow you can play in, Polar Vortex. For your own local weather, Weatherling. For lights, Festivitas.</strong> If you want something that lasts past January, look at the all-season apps below, because there are now plenty of them.</p>
@@ -104,7 +104,7 @@ const guide: Guide = { slug: "best-snow-apps-for-mac", group: "Compare", short: 
       <p>If it’s a character you want, not weather, see <Link href="/guides/desktop-pets-for-mac">desktop pets for Mac</Link>.</p>
       <h2>Where Tumblesky fits</h2>
       <p>This is our own app, so treat this part as an introduction, not a recommendation. Tumblesky has nine weathers: snow, blizzard, blossom, rain, fireflies, leaves, shooting stars, <Link href="/weather/northern-lights">northern lights</Link> and <Link href="/weather/fireworks">fireworks</Link>. Snow piles up on your windows, and you can roll it, stack it and fire it from a slingshot. It needs macOS 14 and asks for no extra permissions.</p>
-      <p>It costs $15 for one Mac, which is more than most of the apps above. It has no sound, doesn’t follow your local weather and doesn’t work with Shortcuts, and we haven’t announced a trial. If any of those matters to you, one of the others will suit you better.</p>
+      <p>It costs $6 for one Mac. Some of the apps above cost less, and some are free. It has no sound, doesn’t follow your local weather and doesn’t work with Shortcuts, and there’s no trial. If any of those matters to you, one of the others will suit you better.</p>
       <p>Is something here out of date? <Link href="/#contact">Tell us</Link> and we’ll fix it.</p>
     </>,
     faq: [
