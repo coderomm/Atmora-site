@@ -1,7 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "tumblesky-vs-snowwall", group: "Compare", short: "Tumblesky vs. SnowWall", title: "Tumblesky vs. SnowWall: which should you get?", image: "og-blizzard.jpg", date: "2026-12-26", updated: "2026-12-26",
+const guide: Guide = { slug: "tumblesky-vs-snowwall", group: "Compare", short: "Tumblesky vs. SnowWall", title: "Tumblesky vs. SnowWall: which should you get?", image: "og-blizzard.jpg", date: "2026-12-26", updated: "2027-01-01",
     description: "SnowWall has free snow and rain, 15 effects and Shortcuts, but needs macOS 26. Tumblesky runs on macOS 14 and lets you play in the snow. A fair look.",
     body: <>
       <p><strong>If your Mac runs macOS 26, start with SnowWall. Its snow and rain are free, so it costs nothing to find out whether you like weather on your desktop.</strong> Tumblesky makes more sense if you’re on macOS 14 or 15, or if you want to build and throw things.</p>
@@ -10,11 +10,11 @@ const guide: Guide = { slug: "tumblesky-vs-snowwall", group: "Compare", short: "
       <p>SnowWall needs macOS 26 or later. Tumblesky needs macOS 14 or later. To see what you have, open the Apple menu and choose About This Mac. If it says Sonoma or Sequoia, SnowWall won’t run until you update.</p>
       <h2>What’s free and what isn’t</h2>
       <p>SnowWall, by Ramiz Kichibekov, was at version 1.3.3 when we looked, updated on December 22, 2026. Snowfall and Rain are free all year. Christmas is free in December, and Cherry Blossom from March 20 to April 30. Pro costs $14.99 once and unlocks all 15 effects. Every Pro effect can be tried for 45 seconds first, and Family Sharing is included.</p>
-      <p>Tumblesky has no free version. It costs $15 for one Mac. So with both paid for, they cost about the same, and the question is what you get.</p>
+      <p>Tumblesky has no free version. It costs $6 for one Mac. SnowWall’s Pro costs more and has more effects, so the question is which ones you’d use.</p>
       <h2>Side by side</h2>
       <Table head={["", "Tumblesky", "SnowWall"]} rows={[
         ["Available", "On this site", "On the Mac App Store"],
-        ["Price", "$15 for one Mac, once", "Snow and rain free. Pro $14.99, once"],
+        ["Price", "$6 for one Mac, once", "Snow and rain free. Pro $14.99, once"],
         ["Needs", "macOS 14", "macOS 26"],
         ["Effects", "Nine weathers", "15, including fog, confetti, hearts and your own emoji"],
         ["Where snow settles", "Window tops, the Dock, the bottom of the screen", "Top of the front window, and the bottom of the screen"],

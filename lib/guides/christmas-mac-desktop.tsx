@@ -1,7 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { Out, Shot, Table, Soon, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "christmas-mac-desktop", group: "How to", short: "Decorate your Mac for Christmas", title: "How to decorate your Mac for Christmas", image: "og-snow.jpg", date: "2026-12-25", updated: "2026-12-26",
+const guide: Guide = { slug: "christmas-mac-desktop", group: "How to", short: "Decorate your Mac for Christmas", title: "How to decorate your Mac for Christmas", image: "og-snow.jpg", date: "2026-12-25", updated: "2027-01-01",
   description: "A wintry wallpaper, lights, falling snow, a tree on your Dock and a visit from Santa. Which parts are free, and how to put it all away again in January.",
   body: <>
     <p><strong>Start with a wintry wallpaper, then add lights, then something that moves.</strong> The wallpaper is free and takes a minute. Lights and snow need an app, and there are free ones.</p>
@@ -19,7 +19,7 @@ const guide: Guide = { slug: "christmas-mac-desktop", group: "How to", short: "D
       [<Out key="s" to="https://pingie.com/snowy/">Snowy!</Out>, "Along the top, or around every edge", "Free", "macOS 15.6"],
       [<Out key="g" to="https://github.com/chriskearney/griswold">Griswold</Out>, "Any edge of each display", "Free", "macOS 13"],
       [<Out key="f" to="https://festivitas.app/">Festivitas</Out>, "On the Dock and menu bar", "From €4", "See its site"],
-      ["Tumblesky (ours)", "Along the tops of your windows", "$15", "macOS 14"],
+      ["Tumblesky (ours)", "Along the tops of your windows", "$6", "macOS 14"],
     ]} />
     <p>Snowy! and Griswold do snow as well. If lights are the main thing for you, <Link href="/guides/tumblesky-vs-festivitas">Festivitas does more with them than we do</Link>.</p>
     <h2>Let it snow</h2>

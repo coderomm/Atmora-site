@@ -2,23 +2,11 @@ import type { Plan } from "./plans";
 /**
  * The share of the US price each country pays, in percent. A copy of the table in Dodo Payments
  * (Settings > Pricing > Purchasing power parity), which is what checkout really charges: change both together.
- * India isn't here: it has its own rupee prices, in lib/plans.ts and on each product in Dodo.
+ * Countries that aren't here pay the US price. India has its own rupee prices, in lib/plans.ts and on each product in Dodo.
  */
 const SHARES: Record<number, string> = {
-  30: "AF AO AZ BD BY BT BI EG GM GH GW ID IR KE KG LA MG MW MY MR MM NP NG PK RU RW SL LK SR SY TJ TZ TH TL TN TM UA UZ VN ZM",
-  35: "DZ AM BJ BO BA BW BN BF KH CM TD CO CG CI ET GE GN GY KZ LS MK ML MN NI NE PY PH SN SZ TG TR UG",
-  40: "BG CF CD DO SV GQ FJ GA IQ LB MU MD ME MA MZ NA RO RS SO ZA ZW",
-  45: "AL AR BH BR CV CL KM DJ EC GT HN JO LR LY PA SD",
-  50: "CN HR DM HU MV OM PE PL LC SA TT",
-  55: "BZ CZ GR LV LT MO MX PT VC ST SC SK",
-  60: "CR CY EE GD JM JP KR KW PG QA WS SG SI ES",
-  65: "AD HT IT MT PS AE UY",
-  70: "AG CW HK KI KN SB",
-  75: "AW AT BE FR DE GL SM SX TO",
-  80: "FI IE NL PR SE",
-  85: "CA NO PW TV GB",
-  90: "AU DK FO LU MH NZ VU VI",
-  95: "BS IL FM",
+  75: "AF AO AZ BD BY BT BI EG GM GH GW ID IR KE KG LA MG MW MY MR MM NP NG PK RU RW SL LK SR SY TJ TZ TH TL TN TM UA UZ VN ZM",
+  87: "DZ AM BJ BO BA BW BN BF KH CM TD CO CG CI ET GE GN GY KZ LS MK ML MN NI NE PY PH SN SZ TG TR UG",
 };
 const SHARE = new Map(Object.entries(SHARES).flatMap(([p, list]) => list.split(" ").map(c => [c, Number(p)] as const)));
 const early = 0.6666; // EARLYSKY takes 33.34% off.

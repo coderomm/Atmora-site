@@ -1,18 +1,18 @@
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
-const guide: Guide = { slug: "tumblesky-vs-flurry", group: "Compare", short: "Tumblesky vs. Flurry", title: "Tumblesky vs. Flurry: two ways to have a snowball fight", image: "og-snow.jpg", date: "2026-12-26", updated: "2026-12-26",
+const guide: Guide = { slug: "tumblesky-vs-flurry", group: "Compare", short: "Tumblesky vs. Flurry", title: "Tumblesky vs. Flurry: two ways to have a snowball fight", image: "og-snow.jpg", date: "2026-12-26", updated: "2027-01-01",
     description: "Flurry lets you knock or tilt a MacBook to shake off its snow. Tumblesky has nine weathers for the whole year. Compare play, seasons and price.",
     body: <>
-      <p><strong>For winter alone, Flurry is a strong pick. It has a catapult, snowmen and holiday lights, and you can knock on your MacBook to shake the snow off. Tumblesky is the one to consider if you want more of the year.</strong> Flurry is $6.99. Tumblesky is $15.</p>
+      <p><strong>For winter alone, Flurry is a strong pick. It has a catapult, snowmen and holiday lights, and you can knock on your MacBook to shake the snow off. Tumblesky is the one to consider if you want more of the year.</strong> Flurry is $6.99. Tumblesky is $6.</p>
       <p className="aside">We’re the makers of Tumblesky. What we say about Flurry comes from <Out to="https://www.flurrydesk.app/">its site</Out>, as it was on {CHECKED}, during a sale that it says ends December 31. We haven’t tried the two together.</p>
       <h2>More alike than most</h2>
       <p>Many snow apps only let snow fall. These two both want you to mess about in it. In both, snow settles on windows and slides off when you move them. You can roll snowballs, stack three into a snowman, load a catapult or slingshot, and send a snowplow. Both bring Santa. Both know autumn leaves and rain, and set off fireworks at New Year.</p>
       <p>So the choice comes down to what each has that the other doesn’t.</p>
       <h2>Side by side</h2>
       <Table head={["", "Tumblesky", "Flurry"]} rows={[
-        ["One Mac", "$15, once", "$6.99, once. Usually $10"],
-        ["Five Macs", "$36, once", "$7.99, once. Usually $12"],
+        ["One Mac", "$6, once", "$6.99, once. Usually $10"],
+        ["Five Macs", "$15, once", "$7.99, once. Usually $12"],
         ["Try it first", "No trial announced", "30 seconds of snow on your own desktop"],
         ["Needs", "macOS 14", "macOS 14"],
         ["Weather", "Nine kinds", "Snow, including a blizzard style, plus autumn and rain"],
@@ -32,9 +32,9 @@ const guide: Guide = { slug: "tumblesky-vs-flurry", group: "Compare", short: "Tu
       <p><b>Fireworks whenever you like.</b> Pick Fireworks in the menu and turn on clicking the desktop in Settings. Then launch them in July if that’s when your party is.</p>
       <p><b>A few winter guests of its own.</b> A fox crosses the bottom of the screen, you can decorate up to three Christmas trees, and Santa leaves one gift a day in season.</p>
       <h2>Before you pay for either</h2>
-      <p>Flurry’s sales are final, because it shows you 30 seconds of real snow on your desktop first. Watch it with your usual windows open and make sure the snow lands where you expect. Tumblesky’s sales are final too, apart from faults and billing mistakes, and we haven’t announced a trial. You can play with the weather on <Link href="/">our home page</Link>, which gives you the idea but isn’t the app itself.</p>
+      <p>Flurry’s sales are final, because it shows you 30 seconds of real snow on your desktop first. Watch it with your usual windows open and make sure the snow lands where you expect. Tumblesky’s sales are final too, apart from faults and billing mistakes, and there’s no trial. You can play with the weather on <Link href="/">our home page</Link>, which gives you the idea but isn’t the app itself.</p>
       <h2>Our verdict</h2>
-      <p>If you have a MacBook, love snow and won’t miss it in April, buy Flurry. It does more with winter for less than half our price. Tumblesky earns its place only if you’ll use the blossom, the fireflies and the lights after the snow has gone.</p>
+      <p>If you have a MacBook, love snow and won’t miss it in April, buy Flurry. It does more with winter than we do. Tumblesky earns its place only if you’ll use the blossom, the fireflies and the lights after the snow has gone.</p>
     </>,
     faq: [
       { q: "Can I knock on my Mac to shake the snow off?", a: "In Flurry, yes. Its site says tapping or tilting a MacBook moves the snow on your windows. In Tumblesky you shake a window with the pointer instead." },
