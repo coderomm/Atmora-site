@@ -56,7 +56,7 @@ export function Bar() {
         {left !== null && <small>{left} of {EARLY.seats} left</small>}
       </> : <>
         <p><span className="wide">Opening in January, with a</span><span className="slim">A</span> third off for the</p>
-        <span className="chip"><span className="wide">first {EARLY.seats} on the waitlist</span><span className="slim">first {EARLY.seats} to join</span></span>
+        <span className="chip"><span className="wide">first {EARLY.waitlist} on the waitlist</span><span className="slim">first {EARLY.waitlist} to join</span></span>
       </>}
       <Link className="go" href="/#pricing" onClick={() => track("offer_bar_clicked")}><span>{ON_SALE ? "Get it" : "See the price"}</span><svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 7h10M8 3l4 4-4 4" /></svg></Link>
       <button type="button" className="shut" onClick={close} aria-label="Close this offer"><svg viewBox="0 0 12 12" width="11" height="11" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><path d="m2 2 8 8M10 2l-8 8" /></svg></button>
