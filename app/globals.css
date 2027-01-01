@@ -289,3 +289,6 @@ html:not([data-nobar], [data-down]) .nav { top: 56px; }
 }
 /* Too short for the heading as well: a little more space keeps it out of sight above the card. */
 @media (max-height: 775px) { .pricing .lead { margin-top: 36px; } }
+/* The facts on the About page: side by side, and stacked on a phone. */
+.facts > div { display: grid; grid-template-columns: 11em 1fr; gap: 4px 20px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.45; } .facts > div:first-child { border-top: 1px solid var(--line); } .facts dt { font-weight: 800; } .facts dd { margin: 0; }
+@media (max-width: 700px) { .facts > div { grid-template-columns: 1fr; } }
