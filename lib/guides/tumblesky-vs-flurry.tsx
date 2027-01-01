@@ -13,7 +13,7 @@ const guide: Guide = { slug: "tumblesky-vs-flurry", group: "Compare", short: "Tu
       <Table head={["", "Tumblesky", "Flurry"]} rows={[
         ["One Mac", "$6, once", "$6.99, once. Usually $10"],
         ["Five Macs", "$15, once", "$7.99, once. Usually $12"],
-        ["Try it first", "No trial announced", "30 seconds of snow on your own desktop"],
+        ["Try it first", "No trial, but a 14-day refund", "30 seconds of snow on your own desktop"],
         ["Needs", "macOS 14", "macOS 14"],
         ["Weather", "Nine kinds", "Snow, including a blizzard style, plus autumn and rain"],
         ["Snow throwing", "Slingshot", "Catapult, and by hand"],
@@ -32,7 +32,7 @@ const guide: Guide = { slug: "tumblesky-vs-flurry", group: "Compare", short: "Tu
       <p><b>Fireworks whenever you like.</b> Pick Fireworks in the menu and turn on clicking the desktop in Settings. Then launch them in July if that’s when your party is.</p>
       <p><b>A few winter guests of its own.</b> A fox crosses the bottom of the screen, you can decorate up to three Christmas trees, and Santa leaves one gift a day in season.</p>
       <h2>Before you pay for either</h2>
-      <p>Flurry’s sales are final, because it shows you 30 seconds of real snow on your desktop first. Watch it with your usual windows open and make sure the snow lands where you expect. Tumblesky’s sales are final too, apart from faults and billing mistakes, and there’s no trial. You can play with the weather on <Link href="/">our home page</Link>, which gives you the idea but isn’t the app itself.</p>
+      <p>Flurry’s sales are final, because it shows you 30 seconds of real snow on your desktop first. Watch it with your usual windows open and make sure the snow lands where you expect. Tumblesky has no trial, but you can get a full refund within 14 days. You can play with the weather on <Link href="/">our home page</Link>, which gives you the idea but isn’t the app itself.</p>
       <h2>Our verdict</h2>
       <p>If you have a MacBook, love snow and won’t miss it in April, buy Flurry. It does more with winter than we do. Tumblesky earns its place only if you’ll use the blossom, the fireflies and the lights after the snow has gone.</p>
     </>,

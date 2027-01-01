@@ -12,7 +12,7 @@ const guide: Guide = { slug: "tumblesky-vs-fallette", group: "Compare", short: "
       <h2>Side by side</h2>
       <Table head={["", "Tumblesky", "Fallette"]} rows={[
         ["Price", "$6 for one Mac, once", "$5.99 for one Mac, or $8.99 for the Macs you own. Usually $7.99 and $11.99"],
-        ["Try it first", "No trial announced", "Free download with a preview of every theme"],
+        ["Try it first", "No trial, but a 14-day refund", "Free download with a preview of every theme"],
         ["Needs", "macOS 14", "macOS 14"],
         ["Themes", "Snow, blizzard, blossom, rain, fireflies, leaves, shooting stars, northern lights, fireworks", "Blossom, forest, rain, autumn, winter, meteor shower"],
         ["Where things land", "Window tops, the Dock, the bottom of the screen", "The same, plus desktop widgets"],
