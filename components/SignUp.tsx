@@ -20,7 +20,7 @@ export function SignUp({ from, button, note = "About one email a month.", onDone
     set("done"); try { localStorage.setItem(LETTER, `${Date.now()}`); } catch {}
     gust(r.left + r.width / 2, r.top, 40); track("email_joined", { from }); onDone?.();
   };
-  if (state === "done") return <p className="joined" role="status"><b>You’re on the {ON_SALE ? "list" : "waitlist"}.</b> {ON_SALE ? "We’ll write when there’s something worth opening." : `${saved === null ? `The first ${EARLY.seats} get a third off.` : saved ? "Your third off is saved." : `If you were one of the first ${EARLY.seats}, your third off is saved.`} We’ll write the day Tumblesky opens.`}</p>;
+  if (state === "done") return <p className="joined" role="status"><b>You’re on the {ON_SALE ? "list" : "waitlist"}.</b> {ON_SALE ? "We’ll write when there’s something worth opening." : `${saved === null ? `The first ${EARLY.waitlist} get a third off.` : saved ? "Your third off is saved." : `If you were one of the first ${EARLY.waitlist}, your third off is saved.`} We’ll write the day Tumblesky opens.`}</p>;
   return (
     <form className="signup" onSubmit={send} noValidate>
       <label className="sr" htmlFor={id}>Your email</label>

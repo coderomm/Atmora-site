@@ -12,5 +12,5 @@ export function Waitlist({ from, id }: { from: string; id?: string }) {
     const go = () => { if (location.hash === `#${id}`) box.current?.querySelector("input")?.focus({ preventScroll: true }); };
     go(); addEventListener("hashchange", go); return () => removeEventListener("hashchange", go);
   }, [id]);
-  return <div className="waitlist" id={id} ref={box}>{ready && !mail ? <p className="btn light wait">Coming in January</p> : <SignUp from={from} button="Join the waitlist" note={early ? `Opens in January. The first ${EARLY.seats} get a third off.` : "Opens in January. About one email a month."} />}</div>;
+  return <div className="waitlist" id={id} ref={box}>{ready && !mail ? <p className="btn light wait">Coming in January</p> : <SignUp from={from} button="Join the waitlist" note={early ? `Opens in January. The first ${EARLY.waitlist} get a third off.` : "Opens in January. About one email a month."} />}</div>;
 }

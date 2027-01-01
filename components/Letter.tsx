@@ -41,7 +41,7 @@ export function Letter() {
     addEventListener("keydown", key); return () => removeEventListener("keydown", key);
   }, [open]);
   const words = ON_SALE ? { t: "Not today? That’s fine", p: "We’ll write when there’s a new weather to try, or an offer worth having." }
-    : { t: "Be there for the first snow", p: early ? `Tumblesky opens in January, and the first ${EARLY.seats} on the waitlist pay a third less.` : "Tumblesky opens in January. We’ll write that day." };
+    : { t: "Be there for the first snow", p: early ? `Tumblesky opens in January, and the first ${EARLY.waitlist} on the waitlist pay a third less.` : "Tumblesky opens in January. We’ll write that day." };
   return (
     <AnimatePresence>{open && !quiet && !pricing && (
       <motion.aside className="letter" aria-label="Email list" data-ledge="22" data-r="26" data-z="8" data-fixed="1" initial={{ y: 60, opacity: 0, rotate: 3 }} animate={{ y: 0, opacity: 1, rotate: 0 }} exit={{ y: 60, opacity: 0, transition: { duration: .2 } }} transition={{ type: "spring", stiffness: 240, damping: 22 }}>

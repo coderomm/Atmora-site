@@ -30,7 +30,7 @@ export function Pricing() {
           </div>
           <p className="sub">{p.sub}</p>
           {offer.early && <div className="early">
-            <p><b>Early-bird price</b> {counted ? `${offer.left} of ${EARLY.seats} places left` : ON_SALE ? "while places last" : `for the first ${EARLY.seats} on the waitlist`}</p>
+            <p><b>Early-bird price</b> {counted ? `${offer.left} of ${EARLY.seats} places left` : ON_SALE ? "while places last" : `for the first ${EARLY.waitlist} on the waitlist`}</p>
             {counted && <i aria-hidden style={{ "--used": `${100 - (offer.left! / EARLY.seats) * 100}%` } as React.CSSProperties} />}
           </div>}
           {ON_SALE ? <><a className="btn big" href={checkout(p, offer)} onClick={() => track("buy_clicked", { plan: p.name, country: offer.country ?? "" })}>Buy for {cost.sign}{now}</a><ToMac /></>

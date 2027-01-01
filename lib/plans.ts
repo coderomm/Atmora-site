@@ -5,7 +5,7 @@ export const PLANS = [
   { name: "5 Macs", sub: "One for everyone at home", macs: 5, price: 15, inr: 1125, id: "pdt_0Ntzg4idfgaKB4HXtd9j6" },
 ];
 export type Plan = (typeof PLANS)[number];
-/** The launch offer: a real code in Dodo Payments, which stops working by itself after `seats` uses. */
-export const EARLY = { code: "EARLYSKY", seats: 100, share: 2 / 3 };
+/** The launch offer: a real code in Dodo Payments, which stops working by itself after `seats` uses. The first `waitlist` people who joined before the launch get a code of their own. */
+export const EARLY = { code: "EARLYSKY", seats: 10, waitlist: 100, share: 2 / 3 };
 /** Turns true by itself when the app's release script adds release.json. */
 export const ON_SALE = process.env.ON_SALE === "yes";
