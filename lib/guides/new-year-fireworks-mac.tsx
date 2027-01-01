@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { Out, Shot, Soon, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "new-year-fireworks-mac", group: "How to", short: "New Year fireworks on your Mac", title: "How to get New Year fireworks on your Mac", image: "og-fireworks.jpg", date: "2026-12-25", updated: "2026-12-26",
-  description: "Fireworks on your Mac for New Year’s Eve: a video for the party screen or an app for the desktop. How to keep the display awake, and what to test before midnight.",
+  description: "Fireworks on your Mac for New Year’s Eve: a video for the party screen or an app for the desktop. How to keep the display awake, and what to test first.",
   body: <>
     <p><strong>Play a fireworks video full screen, or use an app that draws fireworks over the desktop.</strong> A video suits a party screen, because it has sound. An app suits a Mac you’re still using.</p>
     <h2>For a party screen</h2>

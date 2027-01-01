@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "tumblesky-vs-wonderfall", group: "Compare", short: "Tumblesky vs. Wonderfall", title: "Tumblesky vs. Wonderfall: dress it up or play with it?", image: "og-snow.jpg", date: "2026-12-26", updated: "2027-01-01",
-    description: "Wonderfall is $3.99 with local weather, your own images and a lot to decorate. Tumblesky costs $6 and adds stars, northern lights and fireworks. How they differ.",
+    description: "Wonderfall is $3.99 with local weather, your own images and a lot to decorate. Tumblesky costs $6 and adds stars, northern lights and fireworks.",
     body: <>
       <p><strong>Choose Wonderfall if you like decorating: trees, snowmen with sweaters, lights in your own colors, even your own pictures falling from the sky. Choose Tumblesky if you want night skies and fireworks as well as snow.</strong> Wonderfall costs $3.99. Tumblesky costs $6.</p>
       <p className="aside">We make Tumblesky, so keep that in mind. What we say about Wonderfall comes from <Out to="https://getwonderfall.com/">its site</Out>, <Out to="https://apps.apple.com/us/app/id6755106853">its App Store page</Out> and its release notes, read on {CHECKED}. We haven’t run the two side by side.</p>
