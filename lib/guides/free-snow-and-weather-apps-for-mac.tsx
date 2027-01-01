@@ -68,7 +68,7 @@ const guide: Guide = { slug: "free-snow-and-weather-apps-for-mac", group: "Compa
       { q: "Is there a completely free snow app for Mac?", a: "Yes. Snowy!, Snowdesk, Snowhush and Griswold are free with no paid version that we could find on their pages." },
       { q: "What is the best free rain app for Mac?", a: "Cozy Little Weather keeps its rain and rain sounds free on macOS 14. Luma has free rain among its eight effects. SnowWall has free rain on macOS 26." },
       { q: "Which free snow app works on an older Mac?", a: "Snowhush runs on macOS 12, though some features need macOS 14. Snowdesk, Snow Focus and Griswold run on macOS 13." },
-      { q: "Is Tumblesky free?", a: "No. Tumblesky costs $6 for one Mac, paid once. There’s no free trial." },
+      { q: "Is Tumblesky free?", a: "No. Tumblesky costs $6 for one Mac, paid once. There’s no free trial, but you can get a full refund within 14 days." },
       { q: "Why does macOS say it can’t check an app?", a: "It means Apple hasn’t notarized that app. You can still allow it in System Settings, Privacy & Security, but do that only if you trust where it came from." },
     ], related: ["best-snow-apps-for-mac", "tumblesky-vs-snowy", "tumblesky-vs-luma", "snow-on-mac-desktop"] };
 export default guide;

@@ -7,7 +7,7 @@ export default function Page() {
     <>
       <main className="paper" data-weather=".3"><article className="doc" data-ledge="16" data-r="30">
       <h1>Terms of Service</h1>
-      <p><em>Effective 26 December 2026</em></p>
+      <p><em>Effective 1 January 2027</em></p>
 
       <p>These terms cover your purchase and use of Tumblesky, a macOS desktop app (“the app”). By buying or using the app you agree to them.</p>
 
@@ -32,13 +32,14 @@ export default function Page() {
       <p>Updates within the major version you bought (for example all 1.x versions) are included. A future major version may be sold separately.</p>
 
       <h2 id="refunds">6. Refund and cancellation policy</h2>
-      <p>Because the app is delivered digitally and instantly, all sales are final once a license key has been delivered. We will refund you, or send a replacement key, if:</p>
+      <p>You can get a full refund within 14 days of buying Tumblesky. You don’t have to give a reason. This covers every plan, purchases made with a discount code, and everyone who bought before this policy changed.</p>
+      <p>Email <a href="mailto:mail.coderom@gmail.com">mail.coderom@gmail.com</a> from the address you used at checkout. The refund goes back to the way you paid, through Dodo Payments, and your bank may take a few days to show it. Once you’re refunded, your license key stops working.</p>
+      <p>After 14 days we still refund you, or send a new key, if:</p>
       <ul>
         <li>you were charged twice for the same purchase;</li>
         <li>you paid but did not receive a license key and we cannot deliver one; or</li>
         <li>there was a clear pricing or delivery error on our side.</li>
       </ul>
-      <p>Please contact us at <a href="mailto:mail.coderom@gmail.com">mail.coderom@gmail.com</a> within 7 days of purchase, from the email address you used at checkout. Approved refunds are returned to the original payment method through Dodo Payments.</p>
 
       <h2>7. Acceptable use</h2>
       <p>Do not reverse engineer, crack or bypass the licensing of the app, or use it in any unlawful way.</p>

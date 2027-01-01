@@ -9,7 +9,7 @@ const guide: Guide = { slug: "tumblesky-vs-dreamymac", group: "Compare", short: 
       <h2>Sixteen themes, sold singly or together</h2>
       <p>Winter, Sakura Japan and Autumn overlap with Tumblesky. Most of the others don’t: Sea Life, Halloween, Summer Beach, Jurassic, Ancient Egypt, Pirates, Vikings, Wild West, Steampunk, Cyberpunk and more. Each has its own scenes, visitors and sounds, and the sky can follow the weather in your city.</p>
       <h2>What you’d pay</h2>
-      <Table head={["What you want", "DreamyMac", "Tumblesky"]} rows={[["Just snow", "$7.99", "$6"], ["Snow, blossom and leaves", "$17.97 one by one, or $19.99 for everything", "$6"], ["All of it", "$19.99 for 16 themes and any new ones", "$6 for nine weathers"], ["A second Mac", "One license is for one Mac at a time", "$9 for 3 Macs"], ["Money back", "Full refund within 14 days", "Sales are final, except for faults"]]} />
+      <Table head={["What you want", "DreamyMac", "Tumblesky"]} rows={[["Just snow", "$7.99", "$6"], ["Snow, blossom and leaves", "$17.97 one by one, or $19.99 for everything", "$6"], ["All of it", "$19.99 for 16 themes and any new ones", "$6 for nine weathers"], ["A second Mac", "One license is for one Mac at a time", "$9 for 3 Macs"], ["Money back", "Full refund within 14 days", "Full refund within 14 days"]]} />
       <p>All of these are one-time prices. DreamyMac’s first theme is $7.99 and each extra one is $4.99. For three or more themes, the full set is the sensible buy.</p>
       <h2>Other differences</h2>
       <Table head={["", "Tumblesky", "DreamyMac"]} rows={[["Sound", "No", "Yes"], ["Weather from your city", "No", "Yes"], ["macOS", "14 or later", "12 or later"], ["Windows PC", "No", "Winter theme only"], ["Extra permissions", "None", "None"], ["Snowmen", "Roll them, or let them appear", "Roll them with Option and the pointer"], ["Northern lights and fireworks", "Yes, as weathers", "Not listed as themes"]]} />
@@ -22,11 +22,11 @@ const guide: Guide = { slug: "tumblesky-vs-dreamymac", group: "Compare", short: 
       <h2>Opening DreamyMac the first time</h2>
       <p>Its help page says macOS may tell you it can’t check the app. If so, you open System Settings, choose Privacy & Security and click Open Anyway, once. We mention it so it doesn’t surprise you.</p>
       <h2>Choose DreamyMac if</h2>
-      <ul><li>You want variety and characters more than weather.</li><li>You want sound.</li><li>Your Mac runs macOS 12 or 13.</li><li>You want 14 days to change your mind.</li></ul>
+      <ul><li>You want variety and characters more than weather.</li><li>You want sound.</li><li>Your Mac runs macOS 12 or 13.</li></ul>
       <h2>Choose Tumblesky if</h2>
       <ul><li>You want snow, blossom, rain and leaves without adding up themes.</li><li>You want <Link href="/weather/northern-lights">northern lights</Link>, <Link href="/weather/shooting-stars">shooting stars</Link> or <Link href="/weather/fireworks">fireworks</Link>.</li><li>You have three or more Macs.</li></ul>
       <h2>Our verdict</h2>
-      <p>For sheer variety, DreamyMac’s $19.99 set wins, and the refund makes it easy to try. Tumblesky suits people who only ever wanted the weather.</p>
+      <p>For sheer variety, DreamyMac’s $19.99 set wins. Both give you 14 days to change your mind. Tumblesky suits people who only ever wanted the weather.</p>
     </>, faq: [
       { q: "How much does DreamyMac cost?", a: "Your first theme is $7.99, each extra theme is $4.99, and all 16 are $19.99. You pay once." },
       { q: "Can I use DreamyMac on two Macs?", a: "Its license is for one Mac at a time. You can sign out on one Mac and activate on another." },

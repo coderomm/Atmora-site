@@ -21,8 +21,8 @@ const guide: Guide = { slug: "tumblesky-vs-koiart", group: "Compare", short: "Tu
       <p>With Match my weather on, KoiArt looks up your local weather every hour. It says it uses an area about 25 km wide rather than your exact spot. Tumblesky can’t do this. You pick the weather yourself.</p>
       <h2>Price, tours and refunds</h2>
       <p>KoiArt costs $9 for one computer or $15 for five, and Macs and PCs can share a key. Tumblesky is $6 for one Mac, $9 for three or $15 for five. For a home with a PC in it, KoiArt is the one that covers everything.</p>
-      <p>KoiArt also shows a short tour of its effects on your own screen before you pay. Tumblesky has no trial.</p>
-      <p>Neither app gives refunds for a change of mind. KoiArt refunds you if it doesn’t work on your Mac, you say so within three days and they can’t fix it. Ours covers faults on our side, such as a key that never arrives. See <Link href="/terms#refunds">our refund policy</Link>.</p>
+      <p>KoiArt also shows a short tour of its effects on your own screen before you pay. Tumblesky has no trial, so the refund is your way to try it.</p>
+      <p>Tumblesky gives you a full refund within 14 days, for any reason. KoiArt refunds you if it doesn’t work on your Mac, you say so within three days and they can’t fix it. See <Link href="/terms#refunds">our refund policy</Link>.</p>
       <h2>Privacy</h2>
       <p>The two work alike here: each knows where your windows are, not what’s in them. KoiArt says it also records which effects are used, and crash reports, without tying them to your name or email. Tumblesky has no analytics. KoiArt’s Accessibility request is optional, and only matters for snow on the Dock and widgets.</p>
       <h2>Moving from one to the other</h2>

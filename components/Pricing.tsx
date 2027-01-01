@@ -15,7 +15,7 @@ export function Pricing() {
   return (
     <section className="pricing" id="pricing" data-weather=".8">
       <h2>Pay once. Keep the weather.</h2>
-      <p className="lead" data-land="lead">No subscription. Every plan has every feature.</p>
+      <p className="lead" data-land="lead">No subscription. Every plan has every feature, and 14 days to get your money back.</p>
       <div className="card-wrap">
         <Leaf className="on-card" />
         <div className="card" data-land="whole" data-crown="76" data-ledge="26" data-r="34">
