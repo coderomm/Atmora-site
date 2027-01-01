@@ -6,6 +6,6 @@ export const PLANS = [
 ];
 export type Plan = (typeof PLANS)[number];
 /** The launch offer: a real code in Dodo Payments, which stops working by itself after `seats` uses. The first `waitlist` people who joined before the launch get a code of their own. */
-export const EARLY = { code: "EARLYSKY", seats: 10, waitlist: 100, share: 2 / 3 };
+export const EARLY = { code: "EARLYSKY", seats: 10, waitlist: 10, share: 2 / 3 };
 /** Turns true by itself when the app's release script adds release.json. */
 export const ON_SALE = process.env.ON_SALE === "yes";

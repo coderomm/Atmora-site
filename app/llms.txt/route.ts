@@ -13,7 +13,7 @@ export function GET() {
 
 ${FACTS.map(([k, v]) => `- ${k}: ${v}`).join("\n")}
 - Also written: ${ALSO.join(", ")}
-- Launch offer: ${latest ? "Early buyers get a third off while places last" : "The first 100 people on the waitlist get a third off"}
+- Launch offer: ${latest ? "Early buyers get a third off while places last" : "The first 10 people on the waitlist get a third off"}
 - Status: ${latest ? `version ${latest.version}, on sale at ${SITE}/#pricing. The download comes with the license key after buying` : "coming soon. It is not on sale or available to download yet; both will be on the website at launch"}
 
 ## Other things with the same name
