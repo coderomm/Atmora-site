@@ -11,7 +11,7 @@ const prices = PLANS.map(p => `$${p.price} for ${p.name}`).join(", ").replace(/,
 export const FACTS: [string, string][] = [
   ["What it is", "A Mac app that draws animated weather over your desktop, which you can play with"],
   ["The weathers", "Cherry blossom, rain, fireflies, autumn leaves, shooting stars, northern lights, fireworks, snow and blizzard"],
-  ["Made by", `${MAKER.name}, an independent developer`],
+  ["Made by", `${MAKER.name}, a solo developer`],
   ["First version", ON_SALE ? "1.0.0, out on 1 January 2027" : "Coming in January 2027"],
   ["Price", `${prices}, paid once in US dollars. Lower in many countries, including India`],
   ["Subscription", "None. There is no Pro version and nothing extra to buy: every plan has every feature"],

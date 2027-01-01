@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { Out, Shot, Table, Soon, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "moving-wallpaper-mac", group: "How to", short: "Get a moving wallpaper", title: "How to get a moving wallpaper on a Mac", image: "og-northern-lights.jpg", date: "2026-12-26", updated: "2026-12-26",
-  description: "macOS has aerials that move as you unlock and a screen saver that keeps playing. For motion while you work, or your own video, you need an app. Here’s how to pick.",
+  description: "macOS has aerials that move as you unlock and a screen saver that keeps playing. For motion while you work, or your own video, you need an app. How to pick.",
   body: <>
     <p><strong>You can get some motion for free. macOS comes with aerial wallpapers that move as you lock or unlock, and the same scenes can play as your screen saver. For a wallpaper that keeps moving while you work, you need an app.</strong></p>
     <h2>Free: use what your Mac has</h2>

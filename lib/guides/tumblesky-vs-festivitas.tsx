@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { CHECKED, Out, Shot, Table, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "tumblesky-vs-festivitas", group: "Compare", short: "Tumblesky vs. Festivitas", title: "Tumblesky vs. Festivitas: which suits your Mac?", image: "og-snow.jpg", date: "2026-12-25", updated: "2027-01-01",
-    description: "Festivitas is for holiday lights and snow. Tumblesky is for nine kinds of weather all year. An honest comparison, including where Festivitas is the better choice.",
+    description: "Festivitas is for holiday lights and snow. Tumblesky is for nine kinds of weather all year. An honest comparison, including where Festivitas is better.",
     body: <>
       <p><strong>Choose Festivitas if you want holiday lights on your menu bar and Dock. Choose Tumblesky if you want weather for the whole year that you can play with.</strong></p>
       <p className="aside">We make Tumblesky, so weigh this accordingly. Details about Festivitas come from <Out to="https://festivitas.app/">its site</Out>, <Out to="https://simonbs.gumroad.com/l/festivitas">its store page</Out>, <Out to="https://www.macrumors.com/2026/11/24/festivitas-for-mac-2026-update/">MacRumors</Out> and <Out to="https://9to5mac.com/2026/11/25/festivitas-brings-holiday-cheer-to-your-mac-with-snow-you-can-shovel/">9to5Mac</Out>, checked on {CHECKED}. We haven’t tested the two side by side.</p>

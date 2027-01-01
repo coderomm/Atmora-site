@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { Out, Table, type Guide } from "@/lib/guide-kit";
 const guide: Guide = { slug: "mac-wallpaper-not-moving", group: "How to", short: "Why your wallpaper isn’t moving", title: "Why your Mac wallpaper isn’t moving", image: "og-northern-lights.jpg", date: "2026-12-26", updated: "2026-12-26",
-  description: "Apple’s aerial wallpapers move only as you lock or unlock your Mac. See what each kind of wallpaper does, how to fix one that’s stuck, and how to get more motion.",
+  description: "Apple’s aerial wallpapers move only as you lock or unlock your Mac. See what each kind of wallpaper does, how to fix a stuck one, and how to get more motion.",
   body: <>
     <p><strong>Probably nothing is broken. Apple’s aerial wallpapers move only as you lock or unlock your Mac, then they hold still while you work.</strong> Dynamic wallpapers don’t play like a video either. They slowly get lighter and darker through the day.</p>
     <h2>What each Apple wallpaper does</h2>

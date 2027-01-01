@@ -45,7 +45,7 @@ export const WEATHERS: WeatherPage[] = [
     does: ["About every thirty seconds the lights flare up on their own.", "Want more? Make them surge from the menu bar.", "Light snow can fall in front of the lights."],
     yours: ["From a soft glow to bright, dancing light", "A night sky that shades the top of any wallpaper so the lights stand out", "Light snow on or off"], guides: ["moving-wallpaper-mac", "live-wallpaper-vs-desktop-effects"] },
   { id: "fireworks", slug: "fireworks", name: "Fireworks", title: "Fireworks for your Mac desktop",
-    description: "Fireworks for your Mac desktop. Let the show run by itself, or turn on clicking and set them off yourself. There’s a one-minute show at midnight on New Year’s Day.",
+    description: "Fireworks for your Mac desktop. Let the show run by itself, or turn on clicking and set them off yourself. Plus a one-minute show at midnight on New Year’s Day.",
     lead: "Rockets climb, open into stars and fade to glowing embers.",
     does: ["Turn on Click the desktop to set one off in Settings, and a firework opens where you click.", "Let the show run by itself, or keep it quiet until you set one off.", "With Fireworks chosen, there’s a one-minute show at midnight on New Year’s Day."],
     yours: ["How often the show starts", "Click to launch. It starts switched off", "The New Year show, on or off"], guides: ["new-year-fireworks-mac"] },
